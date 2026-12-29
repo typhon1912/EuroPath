@@ -16,7 +16,7 @@
   <a href="#team">Team</a>
 </p>
 
-> **Status: demo.** You can try the idea on your own computer. The answers are prepared in advance, come with their official sources and **have not been legally reviewed yet**. Please don't base a real application on them.
+> **Status: demo.** The pictures below show how it works. The answers are prepared in advance, come with their official sources and **have not been legally reviewed yet**. Please don't base a real application on them.
 
 ## The demo
 
@@ -44,18 +44,6 @@ Say where you are from, which country you want to study in and which city. EuroP
 |---|---|---|---|
 | ![Start page on a phone](docs/images/demo-phone-start.png) | ![Answer on a phone](docs/images/demo-phone-answer.png) | ![Source on a phone](docs/images/demo-phone-source.png) | ![Dated plan on a phone](docs/images/demo-phone-path.png) |
 
-### Run it
-
-You need [Node.js](https://nodejs.org) 20.9 or newer.
-
-```bash
-npm install
-npm run build
-npm start
-```
-
-Then open <http://localhost:3000>.
-
 **What the demo does not do yet:** there is no live language model, so it only finds prepared answers. The community, accounts and document upload are not included. Local tips are made-up examples and marked as such. Your route and plan stay in your browser.
 
 <details>
@@ -66,8 +54,6 @@ Then open <http://localhost:3000>.
 | `app/`, `components/`, `lib/` | The website (Next.js and TypeScript) |
 | `assistant/` | Matches a question to a prepared answer. No network calls |
 | `content/` | Sources, answers, steps and tips as JSON |
-
-`npm run dev` starts a development version, `npm run check-content` checks the content files, and `npm test` runs the test questions. The test measures whether the right prepared answer is found, not whether it is legally correct.
 
 </details>
 
