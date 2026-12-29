@@ -12,7 +12,7 @@
     <text x="72" y="158" font-size="92" font-weight="700" letter-spacing="-2" fill="#d6e8ff">EuroPath</text>
     <text x="76" y="222" font-size="32" fill="#ffffff">A new country.</text>
     <text x="76" y="264" font-size="32" fill="#ffffff">A little less unknown.</text>
-    <text x="76" y="326" font-size="20" fill="#b9d3f5">Official information and local knowledge for students in Europe</text>
+    <text x="76" y="326" font-size="20" fill="#b9d3f5">Information from official sources, and local knowledge</text>
     <path d="M760 312 C 830 312 830 236 900 236 S 970 160 1040 160 S 1100 92 1160 92" fill="none" stroke="#7fb4f5" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
     <g fill="#0b1a5c" stroke="#d6e8ff" stroke-width="5">
       <circle cx="760" cy="312" r="13"/>

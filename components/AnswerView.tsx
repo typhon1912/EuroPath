@@ -64,6 +64,7 @@ export function SourceBody({ source }: { source: Source | CheckedSource }) {
         {source.quote
           ? "The quoted words are copied exactly, so you can find them in the original."
           : "We may not copy this page’s wording, so this is a summary. The page itself is what counts."}
+        {source.quote && source.level === "eu" && " © European Union, https://eur-lex.europa.eu"}
       </p>
     </>
   );
