@@ -44,18 +44,7 @@ Say where you are from, which country you want to study in and which city. EuroP
 |---|---|---|---|
 | ![Start page on a phone](docs/images/demo-phone-start.png) | ![Answer on a phone](docs/images/demo-phone-answer.png) | ![Source on a phone](docs/images/demo-phone-source.png) | ![Dated plan on a phone](docs/images/demo-phone-path.png) |
 
-**What the demo does not do yet:** there is no live language model, so it only finds prepared answers. The community, accounts and document upload are not included. Local tips are made-up examples and marked as such. Your route and plan stay in your browser.
 
-<details>
-<summary>For developers</summary>
-
-| Folder | What is in it |
-|---|---|
-| `app/`, `components/`, `lib/` | The website (Next.js and TypeScript) |
-| `assistant/` | Matches a question to a prepared answer. No network calls |
-| `content/` | Sources, answers, steps and tips as JSON |
-
-</details>
 
 ## The problem
 
