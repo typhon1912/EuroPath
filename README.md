@@ -16,7 +16,7 @@
   <a href="#team">Team</a>
 </p>
 
-> **Status: demo.** The pictures below show how it works. The answers are prepared in advance, come with their official sources and **have not been legally reviewed yet**. Please don't base a real application on them.
+> **Status: pilot.**
 
 ## The demo
 
