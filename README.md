@@ -51,7 +51,7 @@ Say where you are from, which country you want to study in and which city. EuroP
 Studying in another country starts with rules that are hard to find and harder to understand.
 
 - **Before arrival:** confusing visa paperwork can delay a move or postpone a whole semester.
-- **After arrival:** unclear rules, such as those on health insurance, can lead to unexpected fines.
+- **After arrival:** missing a deadline, such as registering your address, can lead to a fine.
 - **After graduation:** many international graduates leave the EU again.
 
 The official information usually exists, but it is spread across EU, national and city websites, often in a language the student is still learning.
