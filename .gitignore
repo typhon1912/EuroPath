@@ -7,3 +7,7 @@
 credentials*.json
 *recovery*code*
 *recovery*kit*
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo

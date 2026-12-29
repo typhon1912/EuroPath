@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tip-hamburg-1",
+    "place": "hamburg",
+    "text": "I booked my registration appointment from home, the week I signed for my room. One thing less to worry about after landing.",
+    "example": true
+  },
+  {
+    "id": "tip-hamburg-2",
+    "place": "hamburg",
+    "text": "Buy a proper rain jacket before an umbrella. The wind off the water wins every time.",
+    "example": true
+  },
+  {
+    "id": "tip-hamburg-3",
+    "place": "hamburg",
+    "text": "I looked for rooms in Harburg and Wandsbek too. The train ride gave me time to read.",
+    "example": true
+  },
+  {
+    "id": "tip-hamburg-4",
+    "place": "hamburg",
+    "text": "On sunny evenings half my course sits by the Alster. Bring something to share and you will meet people.",
+    "example": true
+  },
+  {
+    "id": "tip-hamburg-5",
+    "place": "hamburg",
+    "text": "I kept paper copies of everything in one folder. It made every appointment calmer.",
+    "example": true
+  },
+  {
+    "id": "tip-munich-1",
+    "place": "munich",
+    "text": "Start looking for a room as early as you can. I wrote to many shared flats before one invited me.",
+    "example": true
+  },
+  {
+    "id": "tip-munich-2",
+    "place": "munich",
+    "text": "I put my name on the letterbox with tape on the first day. My post started arriving that week.",
+    "example": true
+  },
+  {
+    "id": "tip-munich-3",
+    "place": "munich",
+    "text": "The English Garden is where I learned most of my German. People there have time to talk.",
+    "example": true
+  },
+  {
+    "id": "tip-munich-4",
+    "place": "munich",
+    "text": "I do my groceries on Friday evening, before the Saturday rush. My weekends got much quieter.",
+    "example": true
+  },
+  {
+    "id": "tip-munich-5",
+    "place": "munich",
+    "text": "Go to the welcome events even if you are tired. I met my study group there.",
+    "example": true
+  }
+]

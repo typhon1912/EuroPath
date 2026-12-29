@@ -1,0 +1,108 @@
+[
+  {
+    "id": "insurance-step-choose",
+    "topic": "insurance",
+    "stage": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Contact a public health insurer",
+    "text": "Do this once you have your admission letter. Ask which documents it needs and when your cover starts. The date here is our suggestion.",
+    "timing": {
+      "anchor": "start",
+      "offsetDays": -60
+    },
+    "sourceIds": [
+      "insurance-sgb5-5",
+      "insurance-sgb5-199a"
+    ]
+  },
+  {
+    "id": "insurance-step-bridge",
+    "topic": "insurance",
+    "stage": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Cover the days before your insurance starts",
+    "text": "Public student insurance starts with the semester, at the earliest on the day you enrol. If you arrive earlier, you need other cover until then.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": -14
+    },
+    "sourceIds": [
+      "insurance-sgb5-186"
+    ]
+  },
+  {
+    "id": "insurance-step-report-hamburg",
+    "topic": "insurance",
+    "stage": "arrive",
+    "places": [
+      "hamburg"
+    ],
+    "title": "Have your insurance status sent to the university",
+    "text": "For the University of Hamburg, give the insurer the sender number H0002269. Enrolment cannot be completed without the report.",
+    "timing": {
+      "anchor": "start",
+      "offsetDays": -30
+    },
+    "sourceIds": [
+      "insurance-uhh-enrolment"
+    ]
+  },
+  {
+    "id": "insurance-step-report-munich",
+    "topic": "insurance",
+    "stage": "arrive",
+    "places": [
+      "munich"
+    ],
+    "title": "Have your insurance status sent to the university",
+    "text": "For LMU, give the insurer the sender number H0001279 before you register online.",
+    "timing": {
+      "anchor": "start",
+      "offsetDays": -30
+    },
+    "sourceIds": [
+      "insurance-lmu-proof",
+      "insurance-lmu-registration"
+    ]
+  },
+  {
+    "id": "insurance-step-optout",
+    "topic": "insurance",
+    "stage": "arrive",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Do not opt out of public insurance without advice",
+    "text": "An exemption must be requested within three months of the start of compulsory insurance. It cannot be withdrawn and usually lasts for your whole studies.",
+    "timing": {
+      "anchor": "start",
+      "offsetDays": 0
+    },
+    "sourceIds": [
+      "insurance-sgb5-8",
+      "insurance-gesund-bund"
+    ]
+  },
+  {
+    "id": "insurance-step-age-30",
+    "topic": "insurance",
+    "stage": "study",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Turning 30? Check your insurance early",
+    "text": "Compulsory student insurance ends with the semester in which you turn 30. Ask your insurer about your options before then.",
+    "timing": null,
+    "sourceIds": [
+      "insurance-sgb5-190"
+    ]
+  }
+]

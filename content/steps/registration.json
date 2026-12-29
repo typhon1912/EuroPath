@@ -1,0 +1,191 @@
+[
+  {
+    "id": "registration-step-book-hamburg",
+    "topic": "registration",
+    "stage": "visa",
+    "places": [
+      "hamburg"
+    ],
+    "title": "Book your registration appointment",
+    "text": "You can book online or call 115. The offices are busy, so book before you travel if you know your move-in date.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": -14
+    },
+    "sourceIds": [
+      "registration-hamburg-abroad",
+      "registration-uhh-wiso"
+    ]
+  },
+  {
+    "id": "registration-step-book-munich",
+    "topic": "registration",
+    "stage": "visa",
+    "places": [
+      "munich"
+    ],
+    "title": "Book your registration appointment",
+    "text": "Book at a citizens’ office for a day after you move in. You cannot register for a future date.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": -14
+    },
+    "sourceIds": [
+      "registration-munich"
+    ]
+  },
+  {
+    "id": "registration-step-landlord",
+    "topic": "registration",
+    "stage": "arrive",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Get the landlord’s confirmation",
+    "text": "Ask for the signed Wohnungsgeberbestätigung when you pick up the keys. If you do not get it in time, tell the registration office straight away.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 0
+    },
+    "sourceIds": [
+      "registration-bmg-19"
+    ]
+  },
+  {
+    "id": "registration-step-register-hamburg",
+    "topic": "registration",
+    "stage": "arrive",
+    "places": [
+      "hamburg"
+    ],
+    "title": "Register your address",
+    "text": "Go in person within two weeks of moving in. Bring your passport and the landlord’s confirmation. It costs EUR 16.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 14
+    },
+    "sourceIds": [
+      "registration-bmg-17",
+      "registration-hamburg-abroad"
+    ]
+  },
+  {
+    "id": "registration-step-register-munich",
+    "topic": "registration",
+    "stage": "arrive",
+    "places": [
+      "munich"
+    ],
+    "title": "Register your address",
+    "text": "Go to a citizens’ office within 14 days of moving in. Bring your passport and the landlord’s confirmation. It is free.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 14
+    },
+    "sourceIds": [
+      "registration-bmg-17",
+      "registration-munich"
+    ]
+  },
+  {
+    "id": "registration-step-letterbox",
+    "topic": "registration",
+    "stage": "arrive",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Put your name on the letterbox",
+    "text": "Your tax ID comes by post to your registered address.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 1
+    },
+    "sourceIds": [
+      "registration-tax-id"
+    ]
+  },
+  {
+    "id": "registration-step-broadcast",
+    "topic": "registration",
+    "stage": "arrive",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Sort out the broadcasting fee",
+    "text": "It is EUR 18.36 a month per home. Ask your flatmates whether someone already pays.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 30
+    },
+    "sourceIds": [
+      "registration-broadcast"
+    ]
+  },
+  {
+    "id": "registration-step-tax-id",
+    "topic": "registration",
+    "stage": "study",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Check that your tax ID has arrived",
+    "text": "If no letter has come three months after you registered, ask for it again with the online form of the Federal Central Tax Office.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 104
+    },
+    "sourceIds": [
+      "registration-tax-id"
+    ]
+  },
+  {
+    "id": "registration-step-moving",
+    "topic": "registration",
+    "stage": "study",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Moving to a new flat? Register again",
+    "text": "Register the new address within two weeks of moving in, with a new landlord’s confirmation.",
+    "timing": null,
+    "sourceIds": [
+      "registration-bmg-17",
+      "registration-bmg-19"
+    ]
+  },
+  {
+    "id": "registration-step-leave-hamburg",
+    "topic": "registration",
+    "stage": "stay",
+    "places": [
+      "hamburg"
+    ],
+    "title": "Leaving Germany? Deregister",
+    "text": "Possible from 7 days before you move out until 2 weeks after.",
+    "timing": null,
+    "sourceIds": [
+      "registration-hamburg-leave",
+      "registration-bmg-17"
+    ]
+  },
+  {
+    "id": "registration-step-leave-munich",
+    "topic": "registration",
+    "stage": "stay",
+    "places": [
+      "munich"
+    ],
+    "title": "Leaving Germany? Deregister",
+    "text": "Possible from one week before you move out until two weeks after.",
+    "timing": null,
+    "sourceIds": [
+      "registration-munich-leave",
+      "registration-bmg-17"
+    ]
+  }
+]

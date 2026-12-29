@@ -1,0 +1,1253 @@
+[
+  {
+    "id": "visa-need-visa",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa"
+    ],
+    "questions": [
+      "Do I need a visa to study in Germany?",
+      "Can I enter Germany without a visa and apply for a permit there?",
+      "Which nationalities need a student visa?",
+      "Do Americans need a student visa for Germany?",
+      "I have an Indian passport, do I need a visa to study?"
+    ],
+    "keywords": [
+      "visa",
+      "student visa",
+      "national visa",
+      "nationales Visum",
+      "visa-free",
+      "visumfrei",
+      "passport",
+      "nationality",
+      "entry",
+      "Einreise"
+    ],
+    "status": "depends",
+    "short": "It depends on your passport. Most non-EU students need a national visa before they travel, but citizens of some countries may enter first and apply for the residence permit in Germany.",
+    "details": [
+      {
+        "text": "Longer stays in Germany need a national visa (nationales Visum), issued before entry.",
+        "sourceIds": [
+          "visa-6"
+        ]
+      },
+      {
+        "text": "Citizens of Australia, Canada, Israel, Japan, New Zealand, South Korea, the UK and the USA may enter without a visa and apply for the permit in Germany.",
+        "sourceIds": [
+          "visa-41v"
+        ]
+      },
+      {
+        "text": "The same applies to citizens of Andorra, Brazil, El Salvador, Honduras, Monaco and San Marino, if they do not plan to work, apart from a few listed activities.",
+        "sourceIds": [
+          "visa-41v"
+        ]
+      },
+      {
+        "text": "People who enter this way must apply for the residence permit within 90 days of entry.",
+        "sourceIds": [
+          "visa-41v",
+          "visa-muc-study"
+        ]
+      }
+    ],
+    "conditions": [
+      "Your passport decides, not the country you live in now."
+    ],
+    "followUp": "Which passport do you hold?",
+    "nextStep": "Check your nationality first. If you need a visa, start in the Consular Services Portal.",
+    "warning": "Applying in Germany does not give you the right to work straight away. Check with the office before you start a job.",
+    "office": {
+      "name": "German embassy or consulate, through the Consular Services Portal",
+      "url": "https://digital.diplo.de/studium"
+    }
+  },
+  {
+    "id": "visa-documents",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "visa"
+    ],
+    "questions": [
+      "What documents do I need for a German student visa?",
+      "What papers do I need for the visa application?",
+      "Student visa checklist",
+      "What do I have to submit to the embassy to study in Germany?"
+    ],
+    "keywords": [
+      "documents",
+      "checklist",
+      "Unterlagen",
+      "visa application",
+      "Visumantrag",
+      "admission letter",
+      "Zulassungsbescheid",
+      "motivation letter",
+      "CV",
+      "APS",
+      "passport"
+    ],
+    "status": "depends",
+    "short": "The exact list depends on where you apply. German missions commonly ask for a passport, proof of admission, earlier certificates, language proof, proof of funds and health insurance.",
+    "details": [
+      {
+        "text": "The German missions in India ask for a passport, earlier certificates, language proof, proof of admission, a motivation letter, a CV, proof of funds and health insurance. Most applicants with Indian certificates also need an APS certificate.",
+        "sourceIds": [
+          "visa-india"
+        ]
+      },
+      {
+        "text": "The German missions in Canada ask for similar documents, plus proof of housing for at least the first week. Documents that are not in German or English need a German translation.",
+        "sourceIds": [
+          "visa-canada"
+        ]
+      },
+      {
+        "text": "Applications start online in the Foreign Office's Consular Services Portal.",
+        "sourceIds": [
+          "visa-mig-study"
+        ]
+      }
+    ],
+    "conditions": [
+      "Each German mission publishes its own list, and it may ask for more documents."
+    ],
+    "followUp": "In which country will you apply?",
+    "nextStep": "Open the page of the German mission where you live and use its list.",
+    "warning": null,
+    "office": {
+      "name": "German embassy or consulate, through the Consular Services Portal",
+      "url": "https://digital.diplo.de/studium"
+    }
+  },
+  {
+    "id": "visa-funds",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "How much money do I need to show for a student visa in 2027?",
+      "How much proof of funds do I need to study in Germany?",
+      "How much do I need in my blocked account?",
+      "Is it 934 or 992 euros a month?",
+      "How much money do I need per year as a student in Germany?"
+    ],
+    "keywords": [
+      "proof of funds",
+      "money",
+      "Finanzierungsnachweis",
+      "Lebensunterhalt",
+      "blocked account",
+      "Sperrkonto",
+      "992",
+      "934",
+      "11904",
+      "amount",
+      "BAföG"
+    ],
+    "status": "found",
+    "short": "For 2027 the official amount for a study permit is EUR 992 a month. Over twelve months that is EUR 11,904.",
+    "details": [
+      {
+        "text": "The Interior Ministry's notice for 2027 sets EUR 992 a month for study permits.",
+        "sourceIds": [
+          "visa-funds-2027"
+        ]
+      },
+      {
+        "text": "The amount can be lower if you prove that your rent and utilities cost less than EUR 380 a month.",
+        "sourceIds": [
+          "visa-funds-2027"
+        ]
+      },
+      {
+        "text": "Munich asks for at least EUR 11,904 in a blocked account for a first permit.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "Official pages differ. Hamburg's student page showed EUR 934 a month (EUR 11,208 a year) when we read it, which is below the 2027 notice.",
+        "sourceIds": [
+          "visa-hh-students"
+        ]
+      },
+      {
+        "text": "The German missions in Canada show EUR 993 a month, slightly above the notice.",
+        "sourceIds": [
+          "visa-canada"
+        ]
+      },
+      {
+        "text": "The amount follows the student aid (BAföG) rate, and the ministry publishes it each year by 31 August for the year after.",
+        "sourceIds": [
+          "visa-2"
+        ]
+      }
+    ],
+    "conditions": [
+      "The amount is for people admitted to study. A higher amount applies while you are still looking for a study place."
+    ],
+    "followUp": null,
+    "nextStep": "Plan with the 2027 amount and confirm it with the office that handles your application.",
+    "warning": "Amounts change every year. Some official pages still show older figures.",
+    "office": null
+  },
+  {
+    "id": "visa-funds-proof",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "How can I prove that I have enough money to study in Germany?",
+      "Do I have to use a blocked account?",
+      "Can my parents sponsor my studies in Germany?",
+      "Can I use a scholarship as proof of funds?",
+      "What is a Verpflichtungserklärung?"
+    ],
+    "keywords": [
+      "proof of funds",
+      "blocked account",
+      "Sperrkonto",
+      "Verpflichtungserklärung",
+      "declaration of commitment",
+      "sponsor",
+      "scholarship",
+      "Stipendium",
+      "parents",
+      "loan"
+    ],
+    "status": "found",
+    "short": "A blocked account is common but not the only way. A scholarship or a formal declaration by a sponsor (Verpflichtungserklärung) can also be accepted.",
+    "details": [
+      {
+        "text": "The federal overview names a blocked account, a scholarship or a declaration of commitment.",
+        "sourceIds": [
+          "visa-mig-study"
+        ]
+      },
+      {
+        "text": "Munich also accepts a notarised declaration by your parents with proof of their income for the last three months.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "Hamburg names a declaration of commitment as the alternative to showing the money yourself.",
+        "sourceIds": [
+          "visa-hh-students"
+        ]
+      },
+      {
+        "text": "The German missions in India also list proof of an education loan.",
+        "sourceIds": [
+          "visa-india"
+        ]
+      }
+    ],
+    "conditions": [
+      "Which proof is accepted can differ between missions and city offices."
+    ],
+    "followUp": null,
+    "nextStep": "Check the list of the mission or city office that handles your application before you pay for an account.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "visa-blocked-account",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "visa"
+    ],
+    "questions": [
+      "How does a blocked account work?",
+      "What is a Sperrkonto?",
+      "How do I open a blocked account for Germany?",
+      "Which blocked account provider should I choose?",
+      "How do I get my money out of a blocked account?"
+    ],
+    "keywords": [
+      "blocked account",
+      "Sperrkonto",
+      "provider",
+      "bank",
+      "open account",
+      "withdraw",
+      "monthly",
+      "release"
+    ],
+    "status": "found",
+    "short": "A blocked account (Sperrkonto) holds your living costs for Germany. You can take out only a set amount each month.",
+    "details": [
+      {
+        "text": "You choose the provider yourself, and opening it usually works online. Provider fees come on top of the blocked amount.",
+        "sourceIds": [
+          "visa-aa-blocked"
+        ]
+      },
+      {
+        "text": "It is usually opened for one year, or for a shorter stay.",
+        "sourceIds": [
+          "visa-aa-blocked"
+        ]
+      },
+      {
+        "text": "If the visa is refused, the refusal notice is enough to have the account released. In other cases the German mission or the immigration office has to agree.",
+        "sourceIds": [
+          "visa-aa-blocked"
+        ]
+      },
+      {
+        "text": "The Foreign Office does not recommend any provider and no longer publishes a list.",
+        "sourceIds": [
+          "visa-aa-blocked"
+        ]
+      }
+    ],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Compare a few providers' fees, then check the amount you need for the year you apply.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "visa-seek-place",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa"
+    ],
+    "questions": [
+      "Can I come to Germany before I have a university place?",
+      "Is there a visa to apply for universities in Germany?",
+      "I have no admission yet, can I still get a visa?",
+      "How long can I stay to look for a study place?"
+    ],
+    "keywords": [
+      "study applicant",
+      "Studienbewerbung",
+      "Studienplatzsuche",
+      "no admission",
+      "§ 17",
+      "nine months",
+      "Studienkolleg"
+    ],
+    "status": "found",
+    "short": "Yes, there is a separate permit for people who are still applying for a study place. It lasts up to nine months.",
+    "details": [
+      {
+        "text": "It requires secured living costs, and the school and language background for study or a plan to gain it during the stay.",
+        "sourceIds": [
+          "visa-17"
+        ]
+      },
+      {
+        "text": "It allows work of up to 20 hours a week.",
+        "sourceIds": [
+          "visa-17"
+        ]
+      },
+      {
+        "text": "You must show more money than an admitted student: the student amount plus 10 percent. The federal overview for 2026 gives EUR 1,091 a month.",
+        "sourceIds": [
+          "visa-2",
+          "visa-mig-funds"
+        ]
+      },
+      {
+        "text": "Once admitted, you apply to the local immigration office for the study permit under § 16b.",
+        "sourceIds": [
+          "visa-mig-study"
+        ]
+      }
+    ],
+    "conditions": [
+      "The permit cannot be renewed for the same purpose, according to the federal overview."
+    ],
+    "followUp": null,
+    "nextStep": "If you expect an admission letter soon, compare both routes before you apply.",
+    "warning": "We found the EUR 1,091 figure in an overview for 2026. Confirm the 2027 amount with the German mission.",
+    "office": {
+      "name": "German embassy or consulate, through the Consular Services Portal",
+      "url": "https://digital.diplo.de/studium"
+    }
+  },
+  {
+    "id": "visa-waiting-time",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "visa"
+    ],
+    "questions": [
+      "How long does a German student visa take?",
+      "When should I apply for my student visa?",
+      "My semester starts in October, when do I apply for the visa?",
+      "How many weeks does the embassy need for a study visa?"
+    ],
+    "keywords": [
+      "processing time",
+      "waiting time",
+      "Bearbeitungszeit",
+      "how long",
+      "appointment",
+      "deadline",
+      "embassy",
+      "Botschaft"
+    ],
+    "status": "depends",
+    "short": "It depends on where you apply. There is no single official waiting time for all German missions.",
+    "details": [
+      {
+        "text": "As one example, the German missions in Canada give about four weeks.",
+        "sourceIds": [
+          "visa-canada"
+        ]
+      },
+      {
+        "text": "The missions in India give no time on their study visa page. They warn that missing documents can lead to a refusal.",
+        "sourceIds": [
+          "visa-india"
+        ]
+      }
+    ],
+    "conditions": [
+      "Waiting for an appointment can add to the processing time."
+    ],
+    "followUp": "In which country will you apply?",
+    "nextStep": "Look up the time on your own mission's page, and apply as soon as you have your admission letter.",
+    "warning": null,
+    "office": {
+      "name": "German embassy or consulate, through the Consular Services Portal",
+      "url": "https://digital.diplo.de/studium"
+    }
+  },
+  {
+    "id": "visa-fees",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "visa",
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "How much does a German student visa cost?",
+      "What does the residence permit cost?",
+      "What are the fees for extending my permit?",
+      "How much is the visa fee?"
+    ],
+    "keywords": [
+      "fee",
+      "cost",
+      "price",
+      "Gebühr",
+      "visa fee",
+      "75 euros",
+      "100 euros",
+      "93 euros",
+      "extension"
+    ],
+    "status": "found",
+    "short": "A national visa costs EUR 75. A first residence permit costs EUR 100, and an extension of more than three months costs EUR 93.",
+    "details": [
+      {
+        "text": "The visa regulation sets EUR 75 for a national visa (category D).",
+        "sourceIds": [
+          "visa-46v"
+        ]
+      },
+      {
+        "text": "A first residence permit costs EUR 100. An extension costs EUR 96 for up to three months and EUR 93 for longer.",
+        "sourceIds": [
+          "visa-45v",
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "A change to a different purpose of stay costs EUR 98.",
+        "sourceIds": [
+          "visa-45v"
+        ]
+      },
+      {
+        "text": "Hamburg lists EUR 93 for extending a permit for education.",
+        "sourceIds": [
+          "visa-hh-extend"
+        ]
+      },
+      {
+        "text": "Munich charges no fee to people on German public, German foundation or EU-funded scholarships.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      }
+    ],
+    "conditions": [
+      "Translations, certificates and blocked account fees are extra."
+    ],
+    "followUp": null,
+    "nextStep": "Ask how you can pay before your appointment.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "visa-permit-munich",
+    "topic": "visa",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "How do I apply for a residence permit in Munich?",
+      "What do I need for a student residence permit in Munich?",
+      "How long does the residence permit take in Munich?",
+      "When do I have to apply for my Aufenthaltserlaubnis in Munich?",
+      "KVR student permit documents"
+    ],
+    "keywords": [
+      "residence permit",
+      "Aufenthaltserlaubnis",
+      "Munich",
+      "München",
+      "KVR",
+      "Ausländerbehörde",
+      "processing time",
+      "documents",
+      "online application"
+    ],
+    "status": "found",
+    "short": "Register your address first, then apply online or by post before your visa expires. The city says processing can take up to 10 months.",
+    "details": [
+      {
+        "text": "You need the application form, a passport, a digital biometric photo, your visa if you needed one, health insurance for at least one year and proof of funds. The office may ask for more.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "Travel insurance is not enough.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "If you entered without a visa, apply within 90 days of entry.",
+        "sourceIds": [
+          "visa-muc-study",
+          "visa-41v"
+        ]
+      },
+      {
+        "text": "Save the online confirmation. The city says it shows that your current permit stays valid while you wait.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "Official pages differ on the wait. The city says up to 10 months, while LMU says up to 5 months.",
+        "sourceIds": [
+          "visa-muc-study",
+          "visa-lmu"
+        ]
+      }
+    ],
+    "conditions": [
+      "The city page covers people who live in Munich. Other towns have their own office."
+    ],
+    "followUp": null,
+    "nextStep": "Register your address, then send the online application in your first weeks.",
+    "warning": null,
+    "office": {
+      "name": "Munich immigration office (Servicestelle für Zuwanderung und Einbürgerung)",
+      "url": "https://stadt.muenchen.de/service/info/servicestelle-fur-zuwanderung-und-einburgerung/1080627/"
+    }
+  },
+  {
+    "id": "visa-permit-hamburg",
+    "topic": "visa",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "How do I apply for a residence permit in Hamburg?",
+      "What do I need for a student residence permit in Hamburg?",
+      "How long does the residence permit take in Hamburg?",
+      "Where do I apply for my Aufenthaltserlaubnis in Hamburg?"
+    ],
+    "keywords": [
+      "residence permit",
+      "Aufenthaltserlaubnis",
+      "Hamburg",
+      "Ausländerbehörde",
+      "Amt für Migration",
+      "Hamburg Service",
+      "processing time",
+      "documents",
+      "online application"
+    ],
+    "status": "found",
+    "short": "Apply through Hamburg's online service before your visa expires. You upload your documents and then receive an appointment.",
+    "details": [
+      {
+        "text": "The online service asks about your situation, shows the documents you need and takes the upload. You do not have to request the appointment yourself.",
+        "sourceIds": [
+          "visa-hh-online"
+        ]
+      },
+      {
+        "text": "Hamburg asks students for an admission letter or enrolment certificate, proof of funds and sufficient health insurance.",
+        "sourceIds": [
+          "visa-hh-students"
+        ]
+      },
+      {
+        "text": "The city says processing takes several weeks, and that complete documents matter most.",
+        "sourceIds": [
+          "visa-hh-online"
+        ]
+      },
+      {
+        "text": "If you entered without a visa, apply within 90 days of entry.",
+        "sourceIds": [
+          "visa-41v"
+        ]
+      },
+      {
+        "text": "The proof of funds amount differs between official pages: EUR 934 a month on Hamburg's student page, EUR 992 in the notice for 2027.",
+        "sourceIds": [
+          "visa-hh-students",
+          "visa-funds-2027"
+        ]
+      }
+    ],
+    "conditions": [
+      "The online service needs a valid visa or permit, unless you may enter Germany without a visa."
+    ],
+    "followUp": null,
+    "nextStep": "Collect the documents and start the online application in your first weeks.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg immigration office (online service for residence permits)",
+      "url": "https://serviceportal.hamburg.de/HamburgGateway/Service/Entry/AFM_Aufgen/"
+    }
+  },
+  {
+    "id": "visa-duration",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "How long is a student residence permit valid?",
+      "Is my student permit valid for two or three years?",
+      "Can I extend my student permit until I finish my degree?",
+      "What if my studies take longer than planned?"
+    ],
+    "keywords": [
+      "validity",
+      "duration",
+      "Geltungsdauer",
+      "extend",
+      "Verlängerung",
+      "two years",
+      "three years",
+      "standard period",
+      "Regelstudienzeit"
+    ],
+    "status": "found",
+    "short": "The law says a study permit normally runs for two years at a time. Your own permit can differ, so check the date on it.",
+    "details": [
+      {
+        "text": "Under § 16b, first permits and extensions normally run for two years. If the course is shorter, the permit covers the course.",
+        "sourceIds": [
+          "visa-16b"
+        ]
+      },
+      {
+        "text": "Munich's pages say the permit is usually issued for three years.",
+        "sourceIds": [
+          "visa-muc-study",
+          "visa-muc-study-de"
+        ]
+      },
+      {
+        "text": "It is extended if the degree is not finished yet and can still be reached in a reasonable time.",
+        "sourceIds": [
+          "visa-16b"
+        ]
+      },
+      {
+        "text": "For extensions, Munich asks for exam transcripts from the 4th semester, and for a certificate if you go past the standard study period.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      }
+    ],
+    "conditions": [
+      "The office decides what a reasonable time is in each case."
+    ],
+    "followUp": null,
+    "nextStep": "Put the expiry date in your calendar, with a reminder at least three months earlier.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "visa-extend-hamburg",
+    "topic": "visa",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "study"
+    ],
+    "questions": [
+      "How do I extend my student permit in Hamburg?",
+      "When should I renew my residence permit in Hamburg?",
+      "Aufenthaltserlaubnis verlängern Hamburg Studium"
+    ],
+    "keywords": [
+      "extend",
+      "renew",
+      "Verlängerung",
+      "Hamburg",
+      "8 weeks",
+      "eAT",
+      "residence card"
+    ],
+    "status": "found",
+    "short": "Hamburg asks you to apply online about 8 weeks before your permit expires.",
+    "details": [
+      {
+        "text": "The city lists a passport, a digital biometric photo, proof of study, proof of funds and proof of health insurance. It may ask for more.",
+        "sourceIds": [
+          "visa-hh-extend"
+        ]
+      },
+      {
+        "text": "The fee is EUR 93.",
+        "sourceIds": [
+          "visa-hh-extend",
+          "visa-45v"
+        ]
+      },
+      {
+        "text": "After the appointment, the permit card (eAT) usually takes 2 to 4 weeks. You collect it in person.",
+        "sourceIds": [
+          "visa-hh-extend"
+        ]
+      },
+      {
+        "text": "If you apply before the permit expires, it counts as continuing until the office decides.",
+        "sourceIds": [
+          "visa-81"
+        ]
+      }
+    ],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Start the online application 8 weeks before the expiry date, or earlier.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg immigration office (online service for residence permits)",
+      "url": "https://serviceportal.hamburg.de/HamburgGateway/Service/Entry/AFM_Aufgen/"
+    }
+  },
+  {
+    "id": "visa-extend-munich",
+    "topic": "visa",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "study"
+    ],
+    "questions": [
+      "How do I extend my student permit in Munich?",
+      "When should I renew my residence permit in Munich?",
+      "Aufenthaltserlaubnis verlängern München Studium"
+    ],
+    "keywords": [
+      "extend",
+      "renew",
+      "Verlängerung",
+      "Munich",
+      "München",
+      "KVR",
+      "transcript"
+    ],
+    "status": "found",
+    "short": "Use Munich's online form before your current permit expires. Apply early, because processing can take up to 10 months.",
+    "details": [
+      {
+        "text": "Extensions use the same online form as first applications.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "From the 4th semester, the city asks for exam transcripts. If you go past the standard study period, it asks for a certificate from the university.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "An extension of more than three months costs EUR 93.",
+        "sourceIds": [
+          "visa-muc-study",
+          "visa-45v"
+        ]
+      },
+      {
+        "text": "If you apply before the permit expires, it counts as continuing until the office decides.",
+        "sourceIds": [
+          "visa-81"
+        ]
+      }
+    ],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Apply online well before the expiry date and save the confirmation as a PDF.",
+    "warning": null,
+    "office": {
+      "name": "Munich immigration office (Servicestelle für Zuwanderung und Einbürgerung)",
+      "url": "https://stadt.muenchen.de/service/info/servicestelle-fur-zuwanderung-und-einburgerung/1080627/"
+    }
+  },
+  {
+    "id": "visa-pending",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "What happens if my permit expires while I wait for the new one?",
+      "My residence permit expires soon and I have no appointment, what now?",
+      "What is a Fiktionsbescheinigung?",
+      "Can I stay in Germany while my application is being processed?"
+    ],
+    "keywords": [
+      "expired",
+      "pending",
+      "waiting",
+      "Fiktionsbescheinigung",
+      "Fiktionswirkung",
+      "certificate",
+      "appointment",
+      "processing"
+    ],
+    "status": "found",
+    "short": "If you apply before your permit expires, the law treats the old permit as continuing until the office decides.",
+    "details": [
+      {
+        "text": "This covers applications for an extension and for a different type of permit.",
+        "sourceIds": [
+          "visa-81"
+        ]
+      },
+      {
+        "text": "The office has to issue a certificate about this, the Fiktionsbescheinigung.",
+        "sourceIds": [
+          "visa-81"
+        ]
+      },
+      {
+        "text": "In Munich, the online application gives you a confirmation to save. The city says you may keep working as before while you wait.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      }
+    ],
+    "conditions": [
+      "The application must be made before the expiry date.",
+      "The rule does not cover short-stay (Schengen) visas."
+    ],
+    "followUp": null,
+    "nextStep": "Apply before the expiry date and keep proof of the date you applied.",
+    "warning": "If your permit has already expired, contact the immigration office or a qualified adviser right away.",
+    "office": null
+  },
+  {
+    "id": "visa-travel",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "Can I travel abroad with my student permit?",
+      "How long can I leave Germany without losing my permit?",
+      "Can I go home for the semester break?",
+      "Can I travel while my permit application is pending?"
+    ],
+    "keywords": [
+      "travel",
+      "abroad",
+      "leave Germany",
+      "six months",
+      "Ausreise",
+      "Wiedereinreise",
+      "holiday",
+      "re-entry"
+    ],
+    "status": "depends",
+    "short": "It depends on how long you leave and why. A permit normally lapses if you do not return within six months, or if you leave for good.",
+    "details": [
+      {
+        "text": "The six months can be longer if the immigration office sets a longer period.",
+        "sourceIds": [
+          "visa-51"
+        ]
+      },
+      {
+        "text": "Leaving for a reason that is not temporary ends the permit, whatever the length.",
+        "sourceIds": [
+          "visa-51"
+        ]
+      },
+      {
+        "text": "Study in another EU country under the EU mobility rules is treated differently.",
+        "sourceIds": [
+          "visa-51"
+        ]
+      },
+      {
+        "text": "Munich mentions a re-entry certificate for longer temporary trips abroad.",
+        "sourceIds": [
+          "visa-muc-study-de"
+        ]
+      }
+    ],
+    "conditions": [
+      "We found no official page that clearly covers travel while an application is pending."
+    ],
+    "followUp": "How long will you be away, and is your permit still valid for the whole trip?",
+    "nextStep": "Before a long trip, or one during a pending application, ask your immigration office in writing.",
+    "warning": "Do not book travel during a pending application before the office has confirmed that you can come back.",
+    "office": null
+  },
+  {
+    "id": "visa-change-subject",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study"
+    ],
+    "questions": [
+      "Can I change my subject or university with a student permit?",
+      "What happens to my permit if I switch degree programmes?",
+      "I want to drop out, what happens to my residence permit?",
+      "Do I have to tell the immigration office if I stop studying?"
+    ],
+    "keywords": [
+      "change subject",
+      "Fachwechsel",
+      "Studiengangwechsel",
+      "change university",
+      "Hochschulwechsel",
+      "drop out",
+      "Exmatrikulation",
+      "interrupt"
+    ],
+    "status": "depends",
+    "short": "A change can affect your permit, so speak to the immigration office before you switch or stop. What it means depends on your situation.",
+    "details": [
+      {
+        "text": "LMU warns that changing subject, interrupting studies or leaving the university can affect the permit.",
+        "sourceIds": [
+          "visa-lmu"
+        ]
+      },
+      {
+        "text": "Munich asks for the de-registration and the new enrolment when you change programme or university.",
+        "sourceIds": [
+          "visa-muc-study"
+        ]
+      },
+      {
+        "text": "An extension depends on whether the degree can still be finished in a reasonable time.",
+        "sourceIds": [
+          "visa-16b"
+        ]
+      },
+      {
+        "text": "The University of Hamburg offers its international students short residence consultations, in person or on Zoom.",
+        "sourceIds": [
+          "visa-uhh"
+        ]
+      },
+      {
+        "text": "If your studies end early, you must tell the immigration office within two weeks of learning this.",
+        "sourceIds": [
+          "visa-82"
+        ]
+      }
+    ],
+    "conditions": [
+      "The office looks at each case separately."
+    ],
+    "followUp": "Do you want to change subject, change university, or stop studying?",
+    "nextStep": "Talk to your university's international office first, then to the immigration office.",
+    "warning": "If your studies have already ended early, the two-week period may be running.",
+    "office": null
+  },
+  {
+    "id": "visa-family-munich",
+    "topic": "visa",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa",
+      "study"
+    ],
+    "questions": [
+      "Can my husband or wife come with me to Munich?",
+      "Can I bring my family on a student visa?",
+      "Can my children join me while I study?",
+      "Can my spouse work in Germany while I study?"
+    ],
+    "keywords": [
+      "family",
+      "spouse",
+      "children",
+      "Familiennachzug",
+      "Ehegattennachzug",
+      "husband",
+      "wife",
+      "partner"
+    ],
+    "status": "none",
+    "short": "Our checked sources do not cover family members yet, so we can't answer this. Please ask the immigration office.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Contact the immigration office. If your family lives abroad, also ask the German mission there.",
+    "warning": null,
+    "office": {
+      "name": "Munich immigration office (Servicestelle für Zuwanderung und Einbürgerung)",
+      "url": "https://stadt.muenchen.de/service/info/servicestelle-fur-zuwanderung-und-einburgerung/1080627/"
+    }
+  },
+  {
+    "id": "visa-expired-munich",
+    "topic": "visa",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "My residence permit has already expired, what should I do?",
+      "I missed the deadline to renew my permit",
+      "The immigration office in Munich refused my permit",
+      "I got a letter telling me to leave Germany"
+    ],
+    "keywords": [
+      "expired",
+      "overstay",
+      "abgelaufen",
+      "refused",
+      "Ablehnung",
+      "rejected",
+      "deportation",
+      "Abschiebung",
+      "Widerspruch",
+      "objection"
+    ],
+    "status": "none",
+    "short": "This needs a person who can look at your case, so we don't answer it here. Contact the immigration office or a qualified adviser today.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Keep every letter and note the date it arrived. Take them to a lawyer or a qualified advice service.",
+    "warning": "Letters from the office can contain deadlines. Do not wait.",
+    "office": {
+      "name": "Munich immigration office (Servicestelle für Zuwanderung und Einbürgerung)",
+      "url": "https://stadt.muenchen.de/service/info/servicestelle-fur-zuwanderung-und-einburgerung/1080627/"
+    }
+  },
+  {
+    "id": "visa-family-hamburg",
+    "topic": "visa",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "choose",
+      "visa",
+      "study"
+    ],
+    "questions": [
+      "Can my husband or wife come with me to Hamburg?",
+      "Can I bring my family on a student visa?",
+      "Can my children join me while I study?",
+      "Can my spouse work in Germany while I study?"
+    ],
+    "keywords": [
+      "family",
+      "spouse",
+      "children",
+      "Familiennachzug",
+      "Ehegattennachzug",
+      "husband",
+      "wife",
+      "partner"
+    ],
+    "status": "none",
+    "short": "Our checked sources do not cover family members yet, so we can't answer this. Please ask the immigration office.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Contact the immigration office. If your family lives abroad, also ask the German mission there.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg immigration office (online service for residence permits)",
+      "url": "https://serviceportal.hamburg.de/HamburgGateway/Service/Entry/AFM_Aufgen/"
+    }
+  },
+  {
+    "id": "visa-expired-hamburg",
+    "topic": "visa",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "arrive",
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "My residence permit has already expired, what should I do?",
+      "I missed the deadline to renew my permit",
+      "The immigration office in Hamburg refused my permit",
+      "I got a letter telling me to leave Germany"
+    ],
+    "keywords": [
+      "expired",
+      "overstay",
+      "abgelaufen",
+      "refused",
+      "Ablehnung",
+      "rejected",
+      "deportation",
+      "Abschiebung",
+      "Widerspruch",
+      "objection"
+    ],
+    "status": "none",
+    "short": "This needs a person who can look at your case, so we don't answer it here. Contact the immigration office or a qualified adviser today.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Keep every letter and note the date it arrived. Take them to a lawyer or a qualified advice service.",
+    "warning": "Letters from the office can contain deadlines. Do not wait.",
+    "office": {
+      "name": "Hamburg immigration office (online service for residence permits)",
+      "url": "https://serviceportal.hamburg.de/HamburgGateway/Service/Entry/AFM_Aufgen/"
+    }
+  },
+  {
+    "id": "visa-refused",
+    "topic": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "visa"
+    ],
+    "questions": [
+      "My student visa was refused, what can I do?",
+      "Can I appeal a visa refusal?",
+      "The embassy rejected my application",
+      "Visum abgelehnt, was nun?"
+    ],
+    "keywords": [
+      "refused",
+      "rejected",
+      "Ablehnung",
+      "appeal",
+      "Remonstration",
+      "Klage",
+      "denied",
+      "embassy"
+    ],
+    "status": "none",
+    "short": "A refusal needs someone who can look at your case, so we don't answer it here. Read the refusal letter and contact the German mission or a qualified lawyer.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Note the date you received the letter and get qualified advice quickly.",
+    "warning": "The letter can contain a deadline. Do not wait.",
+    "office": {
+      "name": "German embassy or consulate, through the Consular Services Portal",
+      "url": "https://digital.diplo.de/studium"
+    }
+  }
+]

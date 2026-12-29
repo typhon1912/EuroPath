@@ -1,0 +1,104 @@
+[
+  {
+    "id": "work-step-count-days",
+    "topic": "work",
+    "stage": "study",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Keep track of your working days",
+    "text": "A study permit allows up to 140 full days or 280 half days a year. Note your days and hours from your first job.",
+    "timing": null,
+    "sourceIds": [
+      "work-16b"
+    ]
+  },
+  {
+    "id": "work-step-before-graduation",
+    "topic": "work",
+    "stage": "study",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Plan your stay before your final exam",
+    "text": "The federal advice is to contact the immigration office before you finish your studies. Decide whether you will need a job search permit or already have a job offer. The date is our planning suggestion, not an official deadline.",
+    "timing": {
+      "anchor": "graduation",
+      "offsetDays": -120
+    },
+    "sourceIds": [
+      "work-mig-after"
+    ]
+  },
+  {
+    "id": "work-step-search-munich",
+    "topic": "work",
+    "stage": "stay",
+    "places": [
+      "munich"
+    ],
+    "title": "Apply for the job search permit in Munich",
+    "text": "It lasts up to 18 months. Apply online before your current permit expires. The city says processing takes up to 6 months. The date is our planning suggestion, not an official deadline.",
+    "timing": {
+      "anchor": "graduation",
+      "offsetDays": 7
+    },
+    "sourceIds": [
+      "work-20",
+      "work-muc-search"
+    ]
+  },
+  {
+    "id": "work-step-search-hamburg",
+    "topic": "work",
+    "stage": "stay",
+    "places": [
+      "hamburg"
+    ],
+    "title": "Apply for the job search permit in Hamburg",
+    "text": "It lasts up to 18 months. Use the online service before your current permit expires. The date is our planning suggestion, not an official deadline.",
+    "timing": {
+      "anchor": "graduation",
+      "offsetDays": 7
+    },
+    "sourceIds": [
+      "work-20",
+      "work-hh-search",
+      "work-hh-online"
+    ]
+  },
+  {
+    "id": "work-step-switch",
+    "topic": "work",
+    "stage": "stay",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Got a job offer? Change to a work permit",
+    "text": "Compare the EU Blue Card and the permit for skilled workers with a degree. Check that your permit allows the new job before you start.",
+    "timing": null,
+    "sourceIds": [
+      "work-18b",
+      "work-18g",
+      "work-4a"
+    ]
+  },
+  {
+    "id": "work-step-settlement",
+    "topic": "work",
+    "stage": "stay",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Look into permanent residence",
+    "text": "With a German degree, skilled workers can apply after two years on a skilled worker permit. Blue Card holders can apply after 27 months, or 21 with sufficient German. Count from your first work permit.",
+    "timing": null,
+    "sourceIds": [
+      "work-18c"
+    ]
+  }
+]

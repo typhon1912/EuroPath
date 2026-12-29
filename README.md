@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="#the-demo">Demo</a> ·
   <a href="#the-problem">Problem</a> ·
   <a href="#what-we-are-building">What we are building</a> ·
   <a href="#how-it-will-work">How it will work</a> ·
@@ -15,7 +16,60 @@
   <a href="#team">Team</a>
 </p>
 
-> **Status: planning.** There is no working product yet. This page describes what we intend to build. Pictures of the demo will be added here once the first version exists.
+> **Status: demo.** You can try the idea on your own computer. The answers are prepared in advance, come with their official sources and **have not been legally reviewed yet**. Please don't base a real application on them.
+
+## The demo
+
+Say where you are from, which country you want to study in and which city. EuroPath then answers questions for that route, shows the source behind each answer and builds a dated plan. It covers visas, health insurance, address registration and staying on to work, for students from outside the EU who are moving to Hamburg or Munich.
+
+![Start page: I'm from India and I want to study in Germany, in Munich](docs/images/demo-start.png)
+
+![An answer with its official source beside it](docs/images/demo-answer.png)
+
+### Every step in pictures
+
+| Choose a country, then a city | A country we don't cover yet |
+|---|---|
+| ![Germany is chosen and the page asks which city](docs/images/demo-city.png) | ![France is chosen and the page says it is not covered yet](docs/images/demo-not-covered.png) |
+| **A question without a checked answer** | **My path, with dates** |
+| ![The chat says it has no checked answer and offers the closest questions](docs/images/demo-no-answer.png) | ![A plan with dates for the move](docs/images/demo-path.png) |
+
+**City guide**
+
+![The guide for Munich](docs/images/demo-guide.png)
+
+**On a phone**
+
+| Start | Answer | Source | My path |
+|---|---|---|---|
+| ![Start page on a phone](docs/images/demo-phone-start.png) | ![Answer on a phone](docs/images/demo-phone-answer.png) | ![Source on a phone](docs/images/demo-phone-source.png) | ![Dated plan on a phone](docs/images/demo-phone-path.png) |
+
+### Run it
+
+You need [Node.js](https://nodejs.org) 20.9 or newer.
+
+```bash
+npm install
+npm run build
+npm start
+```
+
+Then open <http://localhost:3000>.
+
+**What the demo does not do yet:** there is no live language model, so it only finds prepared answers. The community, accounts and document upload are not included. Local tips are made-up examples and marked as such. Your route and plan stay in your browser.
+
+<details>
+<summary>For developers</summary>
+
+| Folder | What is in it |
+|---|---|
+| `app/`, `components/`, `lib/` | The website (Next.js and TypeScript) |
+| `assistant/` | Matches a question to a prepared answer. No network calls |
+| `content/` | Sources, answers, steps and tips as JSON |
+
+`npm run dev` starts a development version, `npm run check-content` checks the content files, and `npm test` runs the test questions. The test measures whether the right prepared answer is found, not whether it is legally correct.
+
+</details>
 
 ## The problem
 

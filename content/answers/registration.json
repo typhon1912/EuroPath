@@ -1,0 +1,1018 @@
+[
+  {
+    "id": "registration-deadline",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "How soon do I have to register my address?",
+      "What is the deadline for the Anmeldung?",
+      "Do I have to register if I only stay a short time?",
+      "When do I need to register after arriving in Germany?"
+    ],
+    "keywords": [
+      "register",
+      "address",
+      "deadline",
+      "two weeks",
+      "Anmeldung",
+      "Meldebehörde",
+      "14 days"
+    ],
+    "status": "found",
+    "short": "Within two weeks of moving into your home. The two weeks start when you move in.",
+    "details": [
+      {
+        "text": "This is the rule for anyone who moves into a home in Germany.",
+        "sourceIds": [
+          "registration-bmg-17"
+        ]
+      },
+      {
+        "text": "For someone who normally lives abroad and only stays temporarily, the duty starts after three months.",
+        "sourceIds": [
+          "registration-bmg-27"
+        ]
+      }
+    ],
+    "conditions": [
+      "Students who move here for a degree should plan with the two weeks."
+    ],
+    "followUp": null,
+    "nextStep": "Book an appointment now, even before you travel if you already know your move-in date.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-how-hamburg",
+    "topic": "registration",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "How do I register my address in Hamburg?",
+      "What documents do I need for the Anmeldung in Hamburg?",
+      "How much does registration cost in Hamburg?",
+      "Where do I register in Hamburg?"
+    ],
+    "keywords": [
+      "register",
+      "Anmeldung",
+      "Kundenzentrum",
+      "Hamburg Service",
+      "documents",
+      "fee",
+      "16 euros"
+    ],
+    "status": "found",
+    "short": "Book an appointment and go in person within two weeks of moving in. It costs EUR 16.",
+    "details": [
+      {
+        "text": "Bring your passport, your residence permit if you have one, and the landlord’s confirmation.",
+        "sourceIds": [
+          "registration-hamburg-abroad"
+        ]
+      },
+      {
+        "text": "Bring original birth or marriage certificates if they apply to you. A sworn translation or an apostille may be needed.",
+        "sourceIds": [
+          "registration-hamburg-abroad"
+        ]
+      },
+      {
+        "text": "Everyone moving in with you has to come too. Families at the same address pay EUR 16 together.",
+        "sourceIds": [
+          "registration-hamburg-abroad"
+        ]
+      },
+      {
+        "text": "The University of Hamburg also tells its international students to register within two weeks.",
+        "sourceIds": [
+          "registration-uhh-address"
+        ]
+      }
+    ],
+    "conditions": [
+      "This is for people moving to Hamburg from abroad."
+    ],
+    "followUp": null,
+    "nextStep": "Book online or call 115.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg registration service",
+      "url": "https://www.hamburg.com/publicservice/info/111142067/n0/"
+    }
+  },
+  {
+    "id": "registration-how-munich",
+    "topic": "registration",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "How do I register my address in Munich?",
+      "What documents do I need for the Anmeldung in Munich?",
+      "How much does registration cost in Munich?",
+      "Where do I register in Munich?"
+    ],
+    "keywords": [
+      "register",
+      "Anmeldung",
+      "Bürgerbüro",
+      "KVR",
+      "Ruppertstraße",
+      "documents",
+      "fee",
+      "free"
+    ],
+    "status": "found",
+    "short": "Go to a citizens’ office (Bürgerbüro) within 14 days of moving in. Registration is free.",
+    "details": [
+      {
+        "text": "Bring your passport and the landlord’s confirmation (Wohnungsgeberbestätigung).",
+        "sourceIds": [
+          "registration-munich"
+        ]
+      },
+      {
+        "text": "You must already live in the home. You cannot register for a future date.",
+        "sourceIds": [
+          "registration-munich"
+        ]
+      },
+      {
+        "text": "You can go yourself or send someone with a written power of attorney and their original ID.",
+        "sourceIds": [
+          "registration-munich"
+        ]
+      },
+      {
+        "text": "The city wants you to register your address first, before the residence permit.",
+        "sourceIds": [
+          "insurance-munich-permit"
+        ]
+      }
+    ],
+    "conditions": [
+      "This is for people living in the City of Munich. Nearby towns have their own offices."
+    ],
+    "followUp": null,
+    "nextStep": "Book an appointment at a citizens’ office.",
+    "warning": null,
+    "office": {
+      "name": "Munich citizens’ office (Bürgerbüro)",
+      "url": "https://stadt.muenchen.de/service/en-GB/info/residence-registration/10424740/n0/"
+    }
+  },
+  {
+    "id": "registration-landlord-form",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "What is a Wohnungsgeberbestätigung?",
+      "What must the landlord confirmation say?",
+      "Is my rental contract enough to register?",
+      "Who signs the landlord confirmation in a shared flat?"
+    ],
+    "keywords": [
+      "landlord confirmation",
+      "Wohnungsgeberbestätigung",
+      "rental contract",
+      "Mietvertrag",
+      "shared flat",
+      "WG"
+    ],
+    "status": "found",
+    "short": "It is a short confirmation from the person who gives you the home that you have moved in. You need it to register.",
+    "details": [
+      {
+        "text": "The law requires the person providing the home, or someone acting for them, to confirm your move-in.",
+        "sourceIds": [
+          "registration-bmg-19"
+        ]
+      },
+      {
+        "text": "It states the landlord’s name and address, the owner’s name if different, the move-in date, the address of the home and everyone who moves in.",
+        "sourceIds": [
+          "registration-bmg-19"
+        ]
+      }
+    ],
+    "conditions": [
+      "If you rent a room from another tenant, ask the registration office who should sign."
+    ],
+    "followUp": null,
+    "nextStep": "Ask for the form before you pick up the keys.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-landlord-refuses",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "What if my landlord refuses to give me the confirmation?",
+      "My landlord says I cannot register, what do I do?",
+      "I did not get the Wohnungsgeberbestätigung in time",
+      "Can a landlord forbid the Anmeldung?"
+    ],
+    "keywords": [
+      "landlord refuses",
+      "no confirmation",
+      "Wohnungsgeberbestätigung",
+      "cannot register",
+      "verweigert"
+    ],
+    "status": "found",
+    "short": "Tell the registration office straight away. The law requires landlords to confirm your move-in, and it requires you to report it if they do not.",
+    "details": [
+      {
+        "text": "This applies if the landlord refuses, and also if the confirmation does not arrive in time.",
+        "sourceIds": [
+          "registration-bmg-19"
+        ]
+      },
+      {
+        "text": "The law sets the deadline for registering at two weeks after you move in.",
+        "sourceIds": [
+          "registration-bmg-17"
+        ]
+      }
+    ],
+    "conditions": [
+      "The office decides how to continue."
+    ],
+    "followUp": null,
+    "nextStep": "Write to the registration office now and keep a copy of your message and of what the landlord wrote.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-online-hamburg",
+    "topic": "registration",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "Can I register my address online in Hamburg?",
+      "Is there an online Anmeldung in Hamburg?",
+      "Can I do the registration without an appointment?"
+    ],
+    "keywords": [
+      "online",
+      "digital",
+      "eID",
+      "BundID",
+      "Online-Ausweis",
+      "Anmeldung online"
+    ],
+    "status": "found",
+    "short": "Not when you first arrive from abroad. That registration is done in person, and only the appointment is booked online.",
+    "details": [
+      {
+        "text": "Everyone moving in has to attend the appointment.",
+        "sourceIds": [
+          "registration-hamburg-abroad"
+        ]
+      },
+      {
+        "text": "For a later move within Hamburg there is a free online service, but it needs a German identity card or an eID card.",
+        "sourceIds": [
+          "registration-hamburg-within"
+        ]
+      }
+    ],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Book an appointment online or call 115.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg registration service",
+      "url": "https://www.hamburg.com/publicservice/info/111142067/n0/"
+    }
+  },
+  {
+    "id": "registration-online-munich",
+    "topic": "registration",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "Can I register my address online in Munich?",
+      "Is there an online Anmeldung in Munich?",
+      "Can I use my residence permit card to register online?"
+    ],
+    "keywords": [
+      "online",
+      "digital",
+      "eID",
+      "BundID",
+      "electronic residence permit",
+      "Anmeldung online"
+    ],
+    "status": "found",
+    "short": "Not yet with a non-EU passport. Plan to go to a citizens’ office.",
+    "details": [
+      {
+        "text": "Munich offers online registration for main homes.",
+        "sourceIds": [
+          "registration-munich"
+        ]
+      },
+      {
+        "text": "The Bavarian state portal says it works for German citizens and for EU citizens with an eID card, and not yet for non-EU citizens with an electronic residence permit.",
+        "sourceIds": [
+          "registration-bavaria-online"
+        ]
+      }
+    ],
+    "conditions": [
+      "The service is being extended, so check the current page."
+    ],
+    "followUp": null,
+    "nextStep": "Book an appointment at a citizens’ office.",
+    "warning": null,
+    "office": {
+      "name": "Munich citizens’ office (Bürgerbüro)",
+      "url": "https://stadt.muenchen.de/service/en-GB/info/residence-registration/10424740/n0/"
+    }
+  },
+  {
+    "id": "registration-late",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "What happens if I register my address too late?",
+      "Is there a fine for late Anmeldung?",
+      "I missed the two-week deadline to register",
+      "How much is the fine for not registering?"
+    ],
+    "keywords": [
+      "late",
+      "fine",
+      "missed deadline",
+      "Bußgeld",
+      "penalty",
+      "1000 euros"
+    ],
+    "status": "found",
+    "short": "Registering late can be fined, with a legal maximum of EUR 1,000. The office decides in each case.",
+    "details": [
+      {
+        "text": "The law covers people who do not register, or register late or incorrectly, on purpose or through carelessness.",
+        "sourceIds": [
+          "registration-bmg-54"
+        ]
+      },
+      {
+        "text": "EUR 1,000 is the upper limit, not a fixed amount.",
+        "sourceIds": [
+          "registration-bmg-54"
+        ]
+      }
+    ],
+    "conditions": [
+      "We cannot say whether you would be fined."
+    ],
+    "followUp": null,
+    "nextStep": "Register as soon as you can and keep proof of when you booked your appointment.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-temporary-hamburg",
+    "topic": "registration",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "Can I register at a hostel, hotel or Airbnb in Hamburg?",
+      "Can I register with a temporary address?",
+      "I have no flat yet, how do I register?"
+    ],
+    "keywords": [
+      "hostel",
+      "hotel",
+      "Airbnb",
+      "temporary",
+      "no flat",
+      "sublet"
+    ],
+    "status": "none",
+    "short": "We found no official Hamburg page that answers this. The registration service can tell you.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Ask the registration service before you book a place to stay, and ask the host if they will sign the landlord’s confirmation.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg registration service",
+      "url": "https://www.hamburg.com/publicservice/info/111142067/n0/"
+    }
+  },
+  {
+    "id": "registration-temporary-munich",
+    "topic": "registration",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "Can I register at a hostel, hotel or Airbnb in Munich?",
+      "Can I register with a temporary address?",
+      "I have no flat yet, how do I register?"
+    ],
+    "keywords": [
+      "hostel",
+      "hotel",
+      "Airbnb",
+      "temporary",
+      "no flat",
+      "sublet"
+    ],
+    "status": "depends",
+    "short": "LMU says students can register with a temporary address, including a hostel, hotel or Airbnb. In practice it depends on whether the host confirms that you live there.",
+    "details": [
+      {
+        "text": "LMU’s guide names boarding houses, hostels, hotels, Airbnb and private rooms.",
+        "sourceIds": [
+          "registration-lmu-address"
+        ]
+      },
+      {
+        "text": "You need a confirmation from the person providing the home. Munich says you can hand in a declaration if you do not have it.",
+        "sourceIds": [
+          "registration-munich",
+          "registration-bmg-19"
+        ]
+      },
+      {
+        "text": "When you move to a new home, you register again.",
+        "sourceIds": [
+          "registration-bmg-17"
+        ]
+      }
+    ],
+    "conditions": [
+      "Your name should be on the letterbox so that official post reaches you."
+    ],
+    "followUp": "Has your host agreed to sign the landlord’s confirmation?",
+    "nextStep": "Ask the host before you book.",
+    "warning": null,
+    "office": {
+      "name": "Munich citizens’ office (Bürgerbüro)",
+      "url": "https://stadt.muenchen.de/service/en-GB/info/residence-registration/10424740/n0/"
+    }
+  },
+  {
+    "id": "registration-friends-address",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "Can I use someone else’s address for the Anmeldung?",
+      "Can my friend let me use their address for registration?",
+      "Someone offers me an address for registration for money"
+    ],
+    "keywords": [
+      "friend",
+      "fake address",
+      "Scheinanmeldung",
+      "buy address",
+      "someone else"
+    ],
+    "status": "found",
+    "short": "No. You register where you actually live, and nobody may offer an address where you do not live.",
+    "details": [
+      {
+        "text": "The law forbids offering or giving someone an address for registration if nobody really moves in or plans to.",
+        "sourceIds": [
+          "registration-bmg-19"
+        ]
+      },
+      {
+        "text": "The person offering it can be fined up to EUR 50,000.",
+        "sourceIds": [
+          "registration-bmg-54"
+        ]
+      }
+    ],
+    "conditions": [
+      "If you really live with a friend, they can confirm your move-in if they provide the home."
+    ],
+    "followUp": null,
+    "nextStep": "If you have no home yet, ask the student services what help they offer with housing.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-no-appointment-hamburg",
+    "topic": "registration",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "What if there is no appointment within two weeks in Hamburg?",
+      "I cannot find an Anmeldung appointment",
+      "All registration appointments are booked"
+    ],
+    "keywords": [
+      "no appointment",
+      "Termin",
+      "booked out",
+      "waiting",
+      "kein Termin"
+    ],
+    "status": "none",
+    "short": "We have no checked official statement on what happens if no appointment is free in time. The registration service can tell you.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Book the first free appointment at any location, call 115 and keep the booking confirmation.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg registration service",
+      "url": "https://www.hamburg.com/publicservice/info/111142067/n0/"
+    }
+  },
+  {
+    "id": "registration-no-appointment-munich",
+    "topic": "registration",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "What if there is no appointment within two weeks in Munich?",
+      "I cannot find an Anmeldung appointment",
+      "All registration appointments are booked"
+    ],
+    "keywords": [
+      "no appointment",
+      "Termin",
+      "booked out",
+      "waiting",
+      "kein Termin"
+    ],
+    "status": "none",
+    "short": "We have no checked official statement on what happens if no appointment is free in time. The citizens’ office can tell you.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Book the first free appointment at any citizens’ office, call 115 and keep the booking confirmation.",
+    "warning": null,
+    "office": {
+      "name": "Munich citizens’ office (Bürgerbüro)",
+      "url": "https://stadt.muenchen.de/service/en-GB/info/residence-registration/10424740/n0/"
+    }
+  },
+  {
+    "id": "registration-certificate",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "What is a Meldebestätigung?",
+      "Do I get proof that I registered?",
+      "Do I need the registration certificate for a bank account?"
+    ],
+    "keywords": [
+      "Meldebestätigung",
+      "registration certificate",
+      "proof of address",
+      "Meldebescheinigung"
+    ],
+    "status": "found",
+    "short": "It is the official confirmation you get when you register. The law says it is free, separate from any fee for registering.",
+    "details": [
+      {
+        "text": "It shows your name, date of birth, address, move-in date and the date you registered.",
+        "sourceIds": [
+          "registration-bmg-24"
+        ]
+      }
+    ],
+    "conditions": [
+      "Banks and other companies decide for themselves which proof they want."
+    ],
+    "followUp": null,
+    "nextStep": "Check the spelling of your name and address before you leave the office, and keep a scan.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-moving",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "Do I have to register again when I move to another flat?",
+      "What do I do when I move within the city?",
+      "Do I need to deregister my old address in Germany?"
+    ],
+    "keywords": [
+      "moving",
+      "new flat",
+      "Ummeldung",
+      "change address",
+      "deregister"
+    ],
+    "status": "found",
+    "short": "Yes. Register the new address within two weeks of moving in. You do not need to deregister the old one if you stay in Germany.",
+    "details": [
+      {
+        "text": "The two-week rule applies to every new home.",
+        "sourceIds": [
+          "registration-bmg-17"
+        ]
+      },
+      {
+        "text": "Deregistering is only for people who leave a home without a new one in Germany.",
+        "sourceIds": [
+          "registration-bmg-17"
+        ]
+      }
+    ],
+    "conditions": [
+      "You need a new landlord’s confirmation."
+    ],
+    "followUp": null,
+    "nextStep": "Book an appointment and bring the confirmation for the new home.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-leaving-hamburg",
+    "topic": "registration",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "stay"
+    ],
+    "questions": [
+      "Do I have to deregister when I leave Hamburg?",
+      "How do I do the Abmeldung in Hamburg?",
+      "What do I do with my registration when I move abroad?"
+    ],
+    "keywords": [
+      "leave Germany",
+      "deregister",
+      "Abmeldung",
+      "move abroad"
+    ],
+    "status": "found",
+    "short": "Yes, if you leave Germany. You can deregister from 7 days before you move out until 2 weeks after.",
+    "details": [
+      {
+        "text": "You can do it in person with an appointment, or by post with the signed form and a copy of your ID.",
+        "sourceIds": [
+          "registration-hamburg-leave"
+        ]
+      },
+      {
+        "text": "Deregistration is free.",
+        "sourceIds": [
+          "registration-hamburg-leave"
+        ]
+      }
+    ],
+    "conditions": [
+      "Moving to another German city does not need it."
+    ],
+    "followUp": null,
+    "nextStep": "Ask for the confirmation and keep it with your papers.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg deregistration service",
+      "url": "https://www.hamburg.com/publicservice/info/11952788/n0/"
+    }
+  },
+  {
+    "id": "registration-leaving-munich",
+    "topic": "registration",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "stay"
+    ],
+    "questions": [
+      "Do I have to deregister when I leave Munich?",
+      "How do I do the Abmeldung in Munich?",
+      "What do I do with my registration when I move abroad?"
+    ],
+    "keywords": [
+      "leave Germany",
+      "deregister",
+      "Abmeldung",
+      "move abroad"
+    ],
+    "status": "found",
+    "short": "Yes, if you leave Germany. You can deregister from one week before you move out until two weeks after.",
+    "details": [
+      {
+        "text": "You can do it by post, or online if you are moving abroad.",
+        "sourceIds": [
+          "registration-munich-leave"
+        ]
+      },
+      {
+        "text": "You need the completed form and a copy of your passport. It is free, and processing takes about three to four weeks.",
+        "sourceIds": [
+          "registration-munich-leave"
+        ]
+      }
+    ],
+    "conditions": [
+      "Moving to another German city does not need it."
+    ],
+    "followUp": null,
+    "nextStep": "Keep the confirmation with your papers.",
+    "warning": null,
+    "office": {
+      "name": "Munich deregistration service",
+      "url": "https://stadt.muenchen.de/service/en-GB/info/deregister-your-address/10425649/n0/"
+    }
+  },
+  {
+    "id": "registration-get-tax-id",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "How do I get a tax ID?",
+      "When will my Steuer-ID arrive?",
+      "I need a tax number for my student job",
+      "My tax ID letter has not arrived"
+    ],
+    "keywords": [
+      "tax ID",
+      "Steuer-ID",
+      "Steueridentifikationsnummer",
+      "student job",
+      "BZSt"
+    ],
+    "status": "found",
+    "short": "You do not apply for it. After your first registration in Germany it is sent to your registered address by post, free of charge.",
+    "details": [
+      {
+        "text": "It is created automatically after the first registration.",
+        "sourceIds": [
+          "registration-tax-id"
+        ]
+      },
+      {
+        "text": "If no letter has come after three months, you can ask for it again with the online form of the Federal Central Tax Office.",
+        "sourceIds": [
+          "registration-tax-id"
+        ]
+      }
+    ],
+    "conditions": [
+      "Your name must be on the letterbox, or the letter may not reach you."
+    ],
+    "followUp": null,
+    "nextStep": "Put your name on the letterbox on the day you move in.",
+    "warning": null,
+    "office": {
+      "name": "Tax ID service (federal portal)",
+      "url": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99102044101000/herausgeber/LeiKa-102730390/region/00"
+    }
+  },
+  {
+    "id": "registration-broadcast-fee",
+    "topic": "registration",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "Do students have to pay the Rundfunkbeitrag?",
+      "I got a letter about a TV and radio fee, is it real?",
+      "Who pays the broadcasting fee in a shared flat?",
+      "How much is the broadcasting fee?"
+    ],
+    "keywords": [
+      "Rundfunkbeitrag",
+      "TV licence",
+      "radio fee",
+      "GEZ",
+      "Beitragsservice",
+      "shared flat",
+      "WG"
+    ],
+    "status": "found",
+    "short": "Yes, normally. It is EUR 18.36 a month per home, so a shared flat pays once.",
+    "details": [
+      {
+        "text": "In a shared flat, one person registers and pays.",
+        "sourceIds": [
+          "registration-broadcast"
+        ]
+      },
+      {
+        "text": "In student halls, a room on a corridor open to everyone counts as its own home.",
+        "sourceIds": [
+          "registration-broadcast"
+        ]
+      },
+      {
+        "text": "Students who receive BAföG and do not live with their parents can apply for an exemption. International students without it usually cannot.",
+        "sourceIds": [
+          "registration-broadcast"
+        ]
+      }
+    ],
+    "conditions": [
+      "The amount is the one shown on 28 December 2026."
+    ],
+    "followUp": null,
+    "nextStep": "Ask your flatmates whether someone already pays, and note their contribution number.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-first-weeks-hamburg",
+    "topic": "registration",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "What do I need to do in my first weeks in Hamburg?",
+      "What should I do first after I arrive?",
+      "Can you give me a checklist for my arrival?",
+      "In which order do I register, get insured and enrol?"
+    ],
+    "keywords": [
+      "first weeks",
+      "checklist",
+      "arrival",
+      "order",
+      "Ankunft",
+      "to do"
+    ],
+    "status": "found",
+    "short": "Start with your address, then make sure your insurance report has reached the university, finish enrolling, and apply for your residence permit in good time.",
+    "details": [
+      {
+        "text": "Register your address within two weeks of moving in.",
+        "sourceIds": [
+          "registration-bmg-17",
+          "registration-hamburg-abroad"
+        ]
+      },
+      {
+        "text": "Your university needs the report from a public insurer before you can enrol.",
+        "sourceIds": [
+          "insurance-sgb5-199a"
+        ]
+      },
+      {
+        "text": "The study permit asks for sufficient health insurance, so arrange that first.",
+        "sourceIds": [
+          "insurance-hamburg-permit"
+        ]
+      }
+    ],
+    "conditions": [
+      "Your admission letter gives the enrolment dates of your university."
+    ],
+    "followUp": null,
+    "nextStep": "Open your plan to see these steps with dates.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "registration-first-weeks-munich",
+    "topic": "registration",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "arrive"
+    ],
+    "questions": [
+      "What do I need to do in my first weeks in Munich?",
+      "What should I do first after I arrive?",
+      "Can you give me a checklist for my arrival?",
+      "In which order do I register, get insured and enrol?"
+    ],
+    "keywords": [
+      "first weeks",
+      "checklist",
+      "arrival",
+      "order",
+      "Ankunft",
+      "to do"
+    ],
+    "status": "found",
+    "short": "Start with your address, then make sure your insurance report has reached the university, finish enrolling, and apply for your residence permit in good time.",
+    "details": [
+      {
+        "text": "Register your address within two weeks of moving in.",
+        "sourceIds": [
+          "registration-bmg-17",
+          "registration-munich"
+        ]
+      },
+      {
+        "text": "Your university needs the report from a public insurer before you can enrol.",
+        "sourceIds": [
+          "insurance-sgb5-199a"
+        ]
+      },
+      {
+        "text": "Apply for the study permit before your visa runs out. Munich asks you to register your address first.",
+        "sourceIds": [
+          "insurance-munich-permit"
+        ]
+      }
+    ],
+    "conditions": [
+      "Your admission letter gives the enrolment dates of your university."
+    ],
+    "followUp": null,
+    "nextStep": "Open your plan to see these steps with dates.",
+    "warning": null,
+    "office": null
+  }
+]

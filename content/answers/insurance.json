@@ -1,0 +1,909 @@
+[
+  {
+    "id": "insurance-need",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "Do I need health insurance to study in Germany?",
+      "Is health insurance mandatory for students?",
+      "Can I enrol without health insurance?",
+      "What insurance do international students need?"
+    ],
+    "keywords": [
+      "health insurance",
+      "mandatory",
+      "enrol",
+      "Krankenversicherung",
+      "Versicherungspflicht",
+      "gesetzliche Krankenkasse"
+    ],
+    "status": "found",
+    "short": "Yes. Students under 30 are normally insured in the German public system by law, and the university needs proof of your insurance status before you can enrol.",
+    "details": [
+      {
+        "text": "The duty covers students at state and state-recognised universities up to their 30th birthday.",
+        "sourceIds": [
+          "insurance-sgb5-5"
+        ]
+      },
+      {
+        "text": "It does not apply if EU rules or a treaty with your country already give you a right to treatment in Germany.",
+        "sourceIds": [
+          "insurance-sgb5-5"
+        ]
+      },
+      {
+        "text": "Before enrolment, a public insurer has to report your status to the university.",
+        "sourceIds": [
+          "insurance-sgb5-199a"
+        ]
+      }
+    ],
+    "conditions": [
+      "Different rules apply from age 30.",
+      "Some countries have an insurance agreement with Germany."
+    ],
+    "followUp": null,
+    "nextStep": "Contact a public health insurer (gesetzliche Krankenkasse) once you have your admission letter.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-proof-hamburg",
+    "topic": "insurance",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "How do I prove my health insurance to the University of Hamburg?",
+      "What insurance proof do I need to enrol in Hamburg?",
+      "What is the sender number of the University of Hamburg?",
+      "Who sends my insurance status to the university?"
+    ],
+    "keywords": [
+      "proof",
+      "enrolment",
+      "sender number",
+      "Absendernummer",
+      "Einschreibung",
+      "Universität Hamburg",
+      "UHH"
+    ],
+    "status": "found",
+    "short": "You ask a German public health insurer to report your status to the university electronically. Your own insurance card or policy is not enough.",
+    "details": [
+      {
+        "text": "The University of Hamburg’s sender number is H0002269. Give it to the insurer.",
+        "sourceIds": [
+          "insurance-uhh-enrolment"
+        ]
+      },
+      {
+        "text": "Enrolment cannot be completed until the university has this report.",
+        "sourceIds": [
+          "insurance-uhh-enrolment"
+        ]
+      },
+      {
+        "text": "This also applies with private insurance: a public insurer has to confirm the exemption.",
+        "sourceIds": [
+          "insurance-uhh-international"
+        ]
+      }
+    ],
+    "conditions": [
+      "The number is for the University of Hamburg. Other universities have their own."
+    ],
+    "followUp": null,
+    "nextStep": "Ask a public insurer to send the report as soon as you have your admission letter.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-proof-munich",
+    "topic": "insurance",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "How do I prove my health insurance to LMU Munich?",
+      "What insurance proof do I need to enrol in Munich?",
+      "What is the LMU sender number for health insurance?",
+      "Who sends my insurance status to the university?"
+    ],
+    "keywords": [
+      "proof",
+      "enrolment",
+      "sender number",
+      "Absendernummer",
+      "H0001279",
+      "Einschreibung",
+      "LMU"
+    ],
+    "status": "found",
+    "short": "You ask a German public health insurer to report your status to LMU electronically. Your own insurance card or policy is not enough.",
+    "details": [
+      {
+        "text": "LMU’s sender number is H0001279. Give it to the insurer.",
+        "sourceIds": [
+          "insurance-lmu-proof"
+        ]
+      },
+      {
+        "text": "Request the report before you complete the online registration.",
+        "sourceIds": [
+          "insurance-lmu-proof"
+        ]
+      },
+      {
+        "text": "People with private insurance need this report too. Doctoral students do not.",
+        "sourceIds": [
+          "insurance-lmu-registration"
+        ]
+      }
+    ],
+    "conditions": [
+      "The number is for LMU. Other universities, such as TUM, have their own."
+    ],
+    "followUp": null,
+    "nextStep": "Ask a public insurer to send the report before you register online.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-cost",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa",
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "How much does student health insurance cost?",
+      "What does public health insurance cost per month?",
+      "How much is insurance for students in 2027?",
+      "Is insurance more expensive after 23?"
+    ],
+    "keywords": [
+      "cost",
+      "price",
+      "monthly",
+      "contribution",
+      "Beitrag",
+      "Pflegeversicherung",
+      "Techniker"
+    ],
+    "status": "found",
+    "short": "Expect roughly EUR 140 to 150 a month at the public student rate from January 2027, judging by one large insurer. The exact amount depends on the insurer, your age and whether you have children.",
+    "details": [
+      {
+        "text": "As one example, Techniker Krankenkasse lists EUR 141.16 a month up to age 23 and EUR 148.86 from 23 without children, valid from 1 January 2027. Both include long-term care insurance.",
+        "sourceIds": [
+          "insurance-tk-cost"
+        ]
+      },
+      {
+        "text": "Each public insurer sets its own supplement, so the total differs a little.",
+        "sourceIds": [
+          "insurance-tk-cost",
+          "insurance-gesund-bund"
+        ]
+      }
+    ],
+    "conditions": [
+      "This is the student rate. It normally ends with the semester in which you turn 30."
+    ],
+    "followUp": null,
+    "nextStep": "Compare the monthly total of two or three public insurers.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-over-30",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa",
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "What insurance can I get if I am over 30?",
+      "Can I get student health insurance after 30?",
+      "What happens to my insurance when I turn 30?",
+      "I am 31, which health insurance do I need?"
+    ],
+    "keywords": [
+      "over 30",
+      "age limit",
+      "30",
+      "Altersgrenze",
+      "freiwillige Versicherung",
+      "voluntary"
+    ],
+    "status": "depends",
+    "short": "The public student rate normally ends with the semester in which you turn 30. What is open to you after that depends on your insurance history.",
+    "details": [
+      {
+        "text": "Compulsory student membership ends at the end of the semester in which you turn 30.",
+        "sourceIds": [
+          "insurance-sgb5-190"
+        ]
+      },
+      {
+        "text": "An insurer can extend it for recognised reasons, such as certain family or personal circumstances.",
+        "sourceIds": [
+          "insurance-sgb5-5",
+          "insurance-sgb5-190"
+        ]
+      },
+      {
+        "text": "Voluntary public insurance can be possible from 30, at a higher price.",
+        "sourceIds": [
+          "insurance-gesund-bund",
+          "insurance-tk-cost"
+        ]
+      },
+      {
+        "text": "You still need an insurance report from a public insurer to enrol.",
+        "sourceIds": [
+          "insurance-sgb5-199a"
+        ]
+      }
+    ],
+    "conditions": [
+      "Whether you were insured before, and in which country, matters."
+    ],
+    "followUp": "Were you already in public insurance in Germany or in another country before turning 30?",
+    "nextStep": "Ask a public insurer in writing which options it offers you, before you sign a private contract.",
+    "warning": null,
+    "office": {
+      "name": "Your local Studierendenwerk, advice for international students",
+      "url": "https://www.studierendenwerke.de/en/topics/international-students/services-for-international-students/advice-and-support"
+    }
+  },
+  {
+    "id": "insurance-opt-out",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "visa",
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "Can I choose private health insurance instead of public?",
+      "How do I opt out of public health insurance?",
+      "What is the deadline to be exempted from public insurance?",
+      "Is private insurance a good idea for students?"
+    ],
+    "keywords": [
+      "private",
+      "opt out",
+      "exemption",
+      "Befreiung",
+      "private Krankenversicherung",
+      "three months"
+    ],
+    "status": "found",
+    "short": "The law allows students to apply for an exemption within three months, if they have other health cover. This decision is very hard to change later.",
+    "details": [
+      {
+        "text": "The application goes to a public insurer within three months of the start of compulsory insurance.",
+        "sourceIds": [
+          "insurance-sgb5-8"
+        ]
+      },
+      {
+        "text": "It only takes effect if you prove other health cover.",
+        "sourceIds": [
+          "insurance-sgb5-8"
+        ]
+      },
+      {
+        "text": "The exemption cannot be withdrawn and usually lasts for the whole of your studies.",
+        "sourceIds": [
+          "insurance-sgb5-8",
+          "insurance-gesund-bund"
+        ]
+      },
+      {
+        "text": "The student services guide advises most international students against it. Cheaper private plans can exclude illnesses you already have.",
+        "sourceIds": [
+          "insurance-studierendenwerke"
+        ]
+      }
+    ],
+    "conditions": [
+      "The public insurer decides on the application."
+    ],
+    "followUp": null,
+    "nextStep": "Get advice before you sign a private contract or an exemption form.",
+    "warning": "Opting out cannot be undone. It usually binds you for your whole studies, even if your private insurance becomes expensive or refuses to pay. Speak to a public insurer and a student adviser before you apply.",
+    "office": {
+      "name": "Your local Studierendenwerk, advice for international students",
+      "url": "https://www.studierendenwerke.de/en/topics/international-students/services-for-international-students/advice-and-support"
+    }
+  },
+  {
+    "id": "insurance-switch-back",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "Can I go back to public insurance after choosing private?",
+      "I have private insurance, can I switch to public?",
+      "Can I cancel my exemption from public insurance?",
+      "I regret opting out of public insurance"
+    ],
+    "keywords": [
+      "switch back",
+      "return",
+      "private",
+      "Befreiung",
+      "widerrufen",
+      "change insurance"
+    ],
+    "status": "depends",
+    "short": "Usually not while you are still studying. An exemption cannot be withdrawn, and only a few changes in your situation open a way back.",
+    "details": [
+      {
+        "text": "The law says the exemption cannot be withdrawn.",
+        "sourceIds": [
+          "insurance-sgb5-8"
+        ]
+      },
+      {
+        "text": "Official guidance says students cannot return to public insurance during their studies.",
+        "sourceIds": [
+          "insurance-gesund-bund"
+        ]
+      },
+      {
+        "text": "The student services guide describes a few exceptions, for example after a real break in studies or through family insurance.",
+        "sourceIds": [
+          "insurance-studierendenwerke"
+        ]
+      }
+    ],
+    "conditions": [
+      "A break in your studies can also affect your residence permit."
+    ],
+    "followUp": "Did a public insurer issue you a written exemption (Befreiung)?",
+    "nextStep": "Take your exemption letter to a student adviser before you change or cancel anything.",
+    "warning": "Opting out cannot be undone. It usually binds you for your whole studies, even if your private insurance becomes expensive or refuses to pay. Speak to a public insurer and a student adviser before you apply.",
+    "office": {
+      "name": "Your local Studierendenwerk, advice for international students",
+      "url": "https://www.studierendenwerke.de/en/topics/international-students/services-for-international-students/advice-and-support"
+    }
+  },
+  {
+    "id": "insurance-travel-hamburg",
+    "topic": "insurance",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "Is travel insurance enough to study in Hamburg?",
+      "Can I use travel health insurance for my studies?",
+      "What insurance do I need for the first weeks before my semester starts?",
+      "Does travel insurance count for enrolment?"
+    ],
+    "keywords": [
+      "travel insurance",
+      "incoming insurance",
+      "Reisekrankenversicherung",
+      "first weeks",
+      "visa insurance"
+    ],
+    "status": "found",
+    "short": "No, not for studying. Travel insurance can only bridge the time around your arrival.",
+    "details": [
+      {
+        "text": "The University of Hamburg says travel insurance does not give enough cover for studies.",
+        "sourceIds": [
+          "insurance-uhh-enrolment"
+        ]
+      },
+      {
+        "text": "It usually covers a stay of up to 90 days.",
+        "sourceIds": [
+          "insurance-uhh-international"
+        ]
+      },
+      {
+        "text": "Public student insurance starts with the semester, and at the earliest on the day you enrol.",
+        "sourceIds": [
+          "insurance-sgb5-186"
+        ]
+      }
+    ],
+    "conditions": [
+      "Check with your embassy which insurance it accepts for the visa."
+    ],
+    "followUp": null,
+    "nextStep": "Plan cover for the days between your arrival and the start of your public insurance.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-travel-munich",
+    "topic": "insurance",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "Is travel insurance enough to study in Munich?",
+      "Can I use travel health insurance for my studies?",
+      "What insurance do I need for the first weeks before my semester starts?",
+      "Does travel insurance count for the residence permit?"
+    ],
+    "keywords": [
+      "travel insurance",
+      "incoming insurance",
+      "Reisekrankenversicherung",
+      "first weeks",
+      "visa insurance"
+    ],
+    "status": "found",
+    "short": "No, not for studying or for the residence permit. Travel insurance can only bridge the time until you enrol.",
+    "details": [
+      {
+        "text": "LMU says home travel insurance can only be used until enrolment.",
+        "sourceIds": [
+          "insurance-lmu-health"
+        ]
+      },
+      {
+        "text": "The Munich immigration office does not accept travel health insurance for a study permit.",
+        "sourceIds": [
+          "insurance-munich-permit"
+        ]
+      },
+      {
+        "text": "Public student insurance starts with the semester, and at the earliest on the day you enrol.",
+        "sourceIds": [
+          "insurance-sgb5-186"
+        ]
+      }
+    ],
+    "conditions": [
+      "Check with your embassy which insurance it accepts for the visa."
+    ],
+    "followUp": null,
+    "nextStep": "Plan cover for the days between your arrival and the start of your public insurance.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-home-country",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "Can I use the health insurance from my home country?",
+      "Is my insurance from Turkey valid in Germany?",
+      "Which countries have a health insurance agreement with Germany?",
+      "Do I need German insurance if I am insured at home?"
+    ],
+    "keywords": [
+      "home country",
+      "agreement",
+      "treaty",
+      "Sozialversicherungsabkommen",
+      "Turkey",
+      "Tunisia",
+      "Serbia",
+      "Bosnia",
+      "North Macedonia",
+      "Montenegro",
+      "India",
+      "China"
+    ],
+    "status": "depends",
+    "short": "It depends on the country. A few non-EU countries have an agreement with Germany. Without one, you normally need German insurance.",
+    "details": [
+      {
+        "text": "DAK names Bosnia and Herzegovina, North Macedonia, Montenegro, Serbia, Turkey and Tunisia as examples. Its list is not complete.",
+        "sourceIds": [
+          "insurance-dak-treaty"
+        ]
+      },
+      {
+        "text": "You still need a German public insurer to check your cover and report it to the university.",
+        "sourceIds": [
+          "insurance-dak-treaty",
+          "insurance-sgb5-199a"
+        ]
+      },
+      {
+        "text": "For Turkey, Tunisia and the countries of former Yugoslavia, the student services guide says only immediately necessary treatment is covered, not illnesses from before you arrived.",
+        "sourceIds": [
+          "insurance-studierendenwerke"
+        ]
+      }
+    ],
+    "conditions": [
+      "An agreement can cover less than German insurance."
+    ],
+    "followUp": "Which country are you insured in now, and is it public or private insurance?",
+    "nextStep": "Ask your insurer at home which certificate it issues for studying in Germany, then show it to a German public insurer.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-language-course",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "choose",
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "What insurance do I need during a language course or Studienkolleg?",
+      "Can I join public insurance during a German course?",
+      "Do Studienkolleg students get student insurance?",
+      "What insurance do I need before my degree starts?"
+    ],
+    "keywords": [
+      "language course",
+      "Sprachkurs",
+      "Studienkolleg",
+      "preparatory course",
+      "before degree"
+    ],
+    "status": "depends",
+    "short": "Public student insurance is tied to enrolment in a degree. During a preparatory course you normally need private cover first.",
+    "details": [
+      {
+        "text": "Official guidance says German student insurance is not required during a preparatory language course or similar.",
+        "sourceIds": [
+          "insurance-gesund-bund"
+        ]
+      },
+      {
+        "text": "The student services guide says language students usually cannot join a public insurer, and that Studienkolleg students are not covered by the student rule.",
+        "sourceIds": [
+          "insurance-studierendenwerke"
+        ]
+      },
+      {
+        "text": "For the residence permit you still need enough health cover.",
+        "sourceIds": [
+          "insurance-aufenthg-2"
+        ]
+      }
+    ],
+    "conditions": [
+      "How you are enrolled during the course matters."
+    ],
+    "followUp": "Are you enrolled in the degree already, or only in the course?",
+    "nextStep": "Ask the course provider and a public insurer how you count during the course.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-permit-hamburg",
+    "topic": "insurance",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "visa",
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "Which health insurance is accepted for the residence permit in Hamburg?",
+      "Do I need insurance for my Hamburg residence permit?",
+      "Does the Hamburg immigration office accept private insurance?"
+    ],
+    "keywords": [
+      "residence permit",
+      "Aufenthaltserlaubnis",
+      "immigration office",
+      "Ausländerbehörde",
+      "accepted insurance"
+    ],
+    "status": "depends",
+    "short": "Hamburg asks for sufficient health insurance. German public insurance meets this by law. Its page does not say which private policies count.",
+    "details": [
+      {
+        "text": "Sufficient health insurance is one of the listed requirements for a study permit.",
+        "sourceIds": [
+          "insurance-hamburg-permit"
+        ]
+      },
+      {
+        "text": "By law, public health insurance in Germany counts as enough cover.",
+        "sourceIds": [
+          "insurance-aufenthg-2"
+        ]
+      }
+    ],
+    "conditions": [
+      "The immigration office decides whether a private policy is enough."
+    ],
+    "followUp": "Are you insured with a German public insurer or privately?",
+    "nextStep": "With private insurance, ask the office before your appointment which proof it needs.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg Welcome Center",
+      "url": "https://welcome.hamburg.com/entry-and-residence/residence-permit/students-17520"
+    }
+  },
+  {
+    "id": "insurance-permit-munich",
+    "topic": "insurance",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "visa",
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "Which health insurance is accepted for the residence permit in Munich?",
+      "Do I need insurance for my Munich residence permit?",
+      "Does the Munich immigration office accept private insurance?"
+    ],
+    "keywords": [
+      "residence permit",
+      "Aufenthaltserlaubnis",
+      "immigration office",
+      "Ausländerbehörde",
+      "accepted insurance"
+    ],
+    "status": "found",
+    "short": "Munich accepts a card from a German public insurer. Private insurance must be good enough in type and scope and valid for at least one year.",
+    "details": [
+      {
+        "text": "The city lists both options and says travel health insurance is not enough.",
+        "sourceIds": [
+          "insurance-munich-permit"
+        ]
+      },
+      {
+        "text": "By law, public health insurance in Germany counts as enough cover.",
+        "sourceIds": [
+          "insurance-aufenthg-2"
+        ]
+      }
+    ],
+    "conditions": [
+      "The immigration office decides whether a private policy is enough."
+    ],
+    "followUp": null,
+    "nextStep": "Add your insurance proof to the permit application.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-missed-payments",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study"
+    ],
+    "questions": [
+      "What happens if I do not pay my health insurance?",
+      "Can the university block me for unpaid insurance?",
+      "I missed my insurance payments, can I re-register?"
+    ],
+    "keywords": [
+      "unpaid",
+      "missed payment",
+      "arrears",
+      "Rückmeldung",
+      "Beitragsrückstand",
+      "debt"
+    ],
+    "status": "found",
+    "short": "Unpaid contributions can stop you from enrolling or re-registering for the next semester.",
+    "details": [
+      {
+        "text": "The university refuses enrolment or re-registration if you cannot show that you have met your duties to the insurer.",
+        "sourceIds": [
+          "insurance-sgb5-254"
+        ]
+      }
+    ],
+    "conditions": [
+      "Your insurer can tell you what is open and how to pay it."
+    ],
+    "followUp": null,
+    "nextStep": "Call your insurer as early as you can, before the re-registration deadline.",
+    "warning": null,
+    "office": {
+      "name": "Your local Studierendenwerk, advice for international students",
+      "url": "https://www.studierendenwerke.de/en/topics/international-students/services-for-international-students/advice-and-support"
+    }
+  },
+  {
+    "id": "insurance-doctor",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "How do I see a doctor in Germany?",
+      "What number do I call in an emergency?",
+      "How do I find a doctor near me?",
+      "Where can I get medical help at night or at the weekend?"
+    ],
+    "keywords": [
+      "doctor",
+      "Hausarzt",
+      "emergency",
+      "112",
+      "116117",
+      "Notruf",
+      "hospital"
+    ],
+    "status": "found",
+    "short": "For everyday illness, start with a general practitioner (Hausarzt) and bring your insurance card. In a life-threatening emergency, call 112.",
+    "details": [
+      {
+        "text": "You can choose your doctor. With public insurance, it has to be one approved for public patients.",
+        "sourceIds": [
+          "insurance-gesund-doctor"
+        ]
+      },
+      {
+        "text": "When practices are closed and it is not life-threatening, call 116117. It is open all day, every day.",
+        "sourceIds": [
+          "insurance-116117",
+          "insurance-gesund-doctor"
+        ]
+      },
+      {
+        "text": "The 116117 phone line is in German only, so ask someone to help if you need to.",
+        "sourceIds": [
+          "insurance-116117"
+        ]
+      }
+    ],
+    "conditions": [
+      "With private insurance you usually pay first and claim the money back."
+    ],
+    "followUp": null,
+    "nextStep": "Save 112 and 116117 in your phone.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "insurance-fines",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "arrive",
+      "study"
+    ],
+    "questions": [
+      "Will I get a fine for a health insurance mistake?",
+      "Is there a penalty for having the wrong insurance?",
+      "How much is the fine for no health insurance?"
+    ],
+    "keywords": [
+      "fine",
+      "penalty",
+      "insurance mistake",
+      "Bußgeld",
+      "Strafe"
+    ],
+    "status": "none",
+    "short": "We have no checked official source on this, so we will not guess. A student adviser or a public insurer can tell you what applies.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Ask before you cancel, change or stop paying for any insurance.",
+    "warning": null,
+    "office": {
+      "name": "Your local Studierendenwerk, advice for international students",
+      "url": "https://www.studierendenwerke.de/en/topics/international-students/services-for-international-students/advice-and-support"
+    }
+  },
+  {
+    "id": "insurance-best-insurer",
+    "topic": "insurance",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "visa",
+      "arrive"
+    ],
+    "questions": [
+      "Which health insurance company is the best?",
+      "Should I choose TK, AOK or Barmer?",
+      "Can you recommend a health insurer?"
+    ],
+    "keywords": [
+      "best insurer",
+      "recommend",
+      "TK",
+      "AOK",
+      "Barmer",
+      "DAK",
+      "compare"
+    ],
+    "status": "none",
+    "short": "EuroPath does not recommend insurers. A student adviser can help you compare them without selling you anything.",
+    "details": [],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Compare the monthly price, support in your language and how to reach them.",
+    "warning": null,
+    "office": {
+      "name": "Your local Studierendenwerk, advice for international students",
+      "url": "https://www.studierendenwerke.de/en/topics/international-students/services-for-international-students/advice-and-support"
+    }
+  }
+]

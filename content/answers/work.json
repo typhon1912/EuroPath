@@ -1,0 +1,781 @@
+[
+  {
+    "id": "work-during-studies",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study"
+    ],
+    "questions": [
+      "How much can I work as a student in Germany?",
+      "How many days can I work on a student permit?",
+      "Can I work while I study in Germany?",
+      "Is it 120 or 140 days?",
+      "Can I work full-time in the semester break?"
+    ],
+    "keywords": [
+      "work",
+      "job",
+      "part-time",
+      "140 days",
+      "280 half days",
+      "Arbeitstage",
+      "Nebenjob",
+      "Werkstudent",
+      "working student"
+    ],
+    "status": "found",
+    "short": "A study permit allows up to 140 full days or 280 half days of work a year. The law does not count student side jobs, but check how your city handles them.",
+    "details": [
+      {
+        "text": "The law sets a limit of 140 working days a year. A day of up to four hours counts as half a day.",
+        "sourceIds": [
+          "work-16b"
+        ]
+      },
+      {
+        "text": "The law says student side jobs (studentische Nebentätigkeiten) do not count. The federal overview gives student assistant work at a university as an example.",
+        "sourceIds": [
+          "work-16b-side",
+          "work-mig-students"
+        ]
+      },
+      {
+        "text": "Official pages differ. Munich's page says the limit includes student side jobs.",
+        "sourceIds": [
+          "visa-muc-study-de"
+        ]
+      },
+      {
+        "text": "Hamburg gives the same 140 or 280 days and says student side jobs are also allowed.",
+        "sourceIds": [
+          "visa-hh-students"
+        ]
+      }
+    ],
+    "conditions": [
+      "These rules are for a study permit under § 16b. Other permits have other rules."
+    ],
+    "followUp": null,
+    "nextStep": "Keep a simple list of the days and hours you work.",
+    "warning": "Ask your immigration office how it counts student side jobs before you rely on the exception.",
+    "office": null
+  },
+  {
+    "id": "work-counting-days",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study"
+    ],
+    "questions": [
+      "How are the 140 working days counted?",
+      "Can I work 20 hours a week as a student?",
+      "Does a four-hour shift count as a full day?",
+      "How do I count half days?"
+    ],
+    "keywords": [
+      "counting",
+      "half day",
+      "20 hours",
+      "Arbeitstagekonto",
+      "week",
+      "lecture period",
+      "Vorlesungszeit",
+      "semester break"
+    ],
+    "status": "found",
+    "short": "There are two ways to count, and the better one for you applies each week. You can count by day, or count a whole week as two and a half days.",
+    "details": [
+      {
+        "text": "By day: up to four hours is half a day, and more than four hours is a full day.",
+        "sourceIds": [
+          "work-16b"
+        ]
+      },
+      {
+        "text": "By week: each week counts as two and a half days. In the lecture period this works only if you work no more than 20 hours that week.",
+        "sourceIds": [
+          "work-16b"
+        ]
+      },
+      {
+        "text": "Outside the lecture period, the weekly count applies however your hours are spread.",
+        "sourceIds": [
+          "work-16b"
+        ]
+      }
+    ],
+    "conditions": [
+      "Student insurance has its own rules on working hours, which this answer does not cover."
+    ],
+    "followUp": null,
+    "nextStep": "Write down your hours by week, so you can see which method suits you.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "work-self-employed",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "Can I freelance on a student permit?",
+      "Can I be self-employed while I study?",
+      "Can I start a company as a student in Germany?",
+      "Do I need permission to work as a freelancer?"
+    ],
+    "keywords": [
+      "freelance",
+      "self-employed",
+      "selbständig",
+      "Freiberufler",
+      "Gewerbe",
+      "start-up",
+      "business"
+    ],
+    "status": "depends",
+    "short": "Self-employment needs separate permission from the immigration office. The office decides in each case.",
+    "details": [
+      {
+        "text": "The law allows the office to permit self-employment next to a permit for another purpose.",
+        "sourceIds": [
+          "work-21"
+        ]
+      },
+      {
+        "text": "The federal overview says the office looks at whether the work could delay your studies.",
+        "sourceIds": [
+          "work-mig-students"
+        ]
+      },
+      {
+        "text": "After a German degree, there is an easier route to a self-employment permit if the business relates to your studies.",
+        "sourceIds": [
+          "work-21"
+        ]
+      }
+    ],
+    "conditions": [
+      "You need the permission before you start."
+    ],
+    "followUp": "Are you still studying, or have you already graduated?",
+    "nextStep": "Describe your planned work in a short text and send it to your immigration office.",
+    "warning": "Do not send a first invoice before you have the permission.",
+    "office": null
+  },
+  {
+    "id": "work-search-permit",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "Can I stay in Germany after I graduate?",
+      "How long can I stay to look for a job after my degree?",
+      "What is the 18-month job search permit?",
+      "Is the job search permit 9, 12 or 18 months?",
+      "What happens to my permit after graduation?"
+    ],
+    "keywords": [
+      "after graduation",
+      "job search",
+      "18 months",
+      "Arbeitsplatzsuche",
+      "§ 20",
+      "stay",
+      "graduate",
+      "Absolvent"
+    ],
+    "status": "found",
+    "short": "After a degree in Germany, you can apply for a permit to look for qualified work. It lasts up to 18 months.",
+    "details": [
+      {
+        "text": "The permit is for people who finished a degree in Germany on a study permit. Living costs must be secured.",
+        "sourceIds": [
+          "work-20"
+        ]
+      },
+      {
+        "text": "It cannot be extended beyond the 18 months.",
+        "sourceIds": [
+          "work-20"
+        ]
+      },
+      {
+        "text": "EU law sets a minimum of nine months. Germany allows longer.",
+        "sourceIds": [
+          "work-eu-801",
+          "work-20"
+        ]
+      },
+      {
+        "text": "The federal advice is to book an appointment with the immigration office before you finish your studies.",
+        "sourceIds": [
+          "work-mig-after"
+        ]
+      }
+    ],
+    "conditions": [
+      "The job you look for must be one that a skilled worker or similar permit allows."
+    ],
+    "followUp": null,
+    "nextStep": "Contact the immigration office before your final exam, and apply before your study permit expires.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "work-search-munich",
+    "topic": "work",
+    "places": [
+      "munich"
+    ],
+    "stages": [
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "How do I apply for the job search permit in Munich?",
+      "What documents do I need to stay in Munich after graduation?",
+      "How long does Munich take for the job seeker permit?"
+    ],
+    "keywords": [
+      "job search permit",
+      "Arbeitsplatzsuche",
+      "Munich",
+      "München",
+      "KVR",
+      "documents",
+      "processing time",
+      "fee"
+    ],
+    "status": "found",
+    "short": "Apply online before your current permit expires. Munich says processing takes up to 6 months, and the fee is EUR 100.",
+    "details": [
+      {
+        "text": "Your main home must be registered in Munich.",
+        "sourceIds": [
+          "work-muc-search"
+        ]
+      },
+      {
+        "text": "The city asks for the form, a passport, a biometric photo, proof of your qualification, health insurance, proof of funds and proof of your housing costs.",
+        "sourceIds": [
+          "work-muc-search"
+        ]
+      },
+      {
+        "text": "The online confirmation shows that your current permit stays valid while you wait, and that you may keep working as before.",
+        "sourceIds": [
+          "work-muc-search"
+        ]
+      }
+    ],
+    "conditions": [],
+    "followUp": null,
+    "nextStep": "Ask your university how soon you can get proof of your degree, then apply online.",
+    "warning": null,
+    "office": {
+      "name": "Munich immigration office (Servicestelle für Zuwanderung und Einbürgerung)",
+      "url": "https://stadt.muenchen.de/service/info/servicestelle-fur-zuwanderung-und-einburgerung/1080627/"
+    }
+  },
+  {
+    "id": "work-search-hamburg",
+    "topic": "work",
+    "places": [
+      "hamburg"
+    ],
+    "stages": [
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "How do I apply for the job search permit in Hamburg?",
+      "What do I need to stay in Hamburg after graduation?",
+      "Where do I apply to stay in Hamburg after my degree?"
+    ],
+    "keywords": [
+      "job search permit",
+      "Arbeitsplatzsuche",
+      "Hamburg",
+      "Hamburg Welcome Center",
+      "documents"
+    ],
+    "status": "found",
+    "short": "Hamburg lets graduates of German universities extend their stay by up to 18 months to look for work. You apply through the online service.",
+    "details": [
+      {
+        "text": "The city asks for a completed degree from Germany, secured living costs or a declaration of commitment, and sufficient health insurance.",
+        "sourceIds": [
+          "work-hh-search"
+        ]
+      },
+      {
+        "text": "The online service shows the exact documents for your case and leads to an appointment.",
+        "sourceIds": [
+          "work-hh-online"
+        ]
+      },
+      {
+        "text": "Processing takes several weeks, and it depends mainly on complete documents.",
+        "sourceIds": [
+          "work-hh-online"
+        ]
+      }
+    ],
+    "conditions": [
+      "Hamburg's page gives no fee or waiting time for this permit."
+    ],
+    "followUp": null,
+    "nextStep": "Start the online application before your study permit expires.",
+    "warning": null,
+    "office": {
+      "name": "Hamburg immigration office (online service for residence permits)",
+      "url": "https://serviceportal.hamburg.de/HamburgGateway/Service/Entry/AFM_Aufgen/"
+    }
+  },
+  {
+    "id": "work-during-search",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "stay"
+    ],
+    "questions": [
+      "Can I work while I look for a job after graduation?",
+      "Can I work full-time on the job search permit?",
+      "Can I take any job after my degree while searching?"
+    ],
+    "keywords": [
+      "job search permit",
+      "work",
+      "full-time",
+      "any job",
+      "during search",
+      "side job",
+      "mini job"
+    ],
+    "status": "found",
+    "short": "Yes. During the job search permit you may take any job to support yourself.",
+    "details": [
+      {
+        "text": "The general rule is that a residence permit allows work unless a law forbids or limits it.",
+        "sourceIds": [
+          "work-4a"
+        ]
+      },
+      {
+        "text": "Hamburg says graduates may take any work during this time to support themselves.",
+        "sourceIds": [
+          "work-hh-search"
+        ]
+      },
+      {
+        "text": "The federal overview also says any occupation is allowed while you search.",
+        "sourceIds": [
+          "work-mig-study"
+        ]
+      }
+    ],
+    "conditions": [
+      "This is for the permit after a German degree. The Opportunity Card (Chancenkarte) has a limit on hours."
+    ],
+    "followUp": null,
+    "nextStep": "Check the note on work on your own permit before you sign a contract.",
+    "warning": "The rules for the study permit apply until you hold the new permit. Ask the office if you want to work more while you wait.",
+    "office": null
+  },
+  {
+    "id": "work-search-funds",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "stay"
+    ],
+    "questions": [
+      "How much money do I need for the job search permit?",
+      "Do I need a blocked account after graduation?",
+      "What proof of funds do I need to look for a job after my degree?"
+    ],
+    "keywords": [
+      "proof of funds",
+      "job search permit",
+      "Lebensunterhalt",
+      "blocked account",
+      "money",
+      "amount"
+    ],
+    "status": "depends",
+    "short": "You must show that your living costs are covered, but we found no official 2027 amount for this permit. Ask your immigration office.",
+    "details": [
+      {
+        "text": "The law requires secured living costs for the job search permit.",
+        "sourceIds": [
+          "work-20"
+        ]
+      },
+      {
+        "text": "Munich asks for proof of sufficient funds and of your monthly housing costs.",
+        "sourceIds": [
+          "work-muc-search"
+        ]
+      },
+      {
+        "text": "Hamburg accepts a declaration of commitment as an alternative.",
+        "sourceIds": [
+          "work-hh-search"
+        ]
+      }
+    ],
+    "conditions": [
+      "Your rent and your income can change the amount."
+    ],
+    "followUp": "Will you have a job or savings during the search?",
+    "nextStep": "Ask the office for the amount and the accepted proof before you apply.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "work-blue-card",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "study",
+      "stay"
+    ],
+    "questions": [
+      "What salary do I need for the EU Blue Card in 2027?",
+      "How do I get a Blue Card after my degree?",
+      "What is the EU Blue Card for graduates?",
+      "Blaue Karte EU Gehalt 2027"
+    ],
+    "keywords": [
+      "Blue Card",
+      "Blaue Karte EU",
+      "salary",
+      "Gehalt",
+      "53100",
+      "48108.60",
+      "recent graduate",
+      "shortage occupation",
+      "Mangelberuf"
+    ],
+    "status": "found",
+    "short": "For 2027 the salary limit is EUR 53,100 gross a year. For recent graduates and shortage jobs it is EUR 48,108.60.",
+    "details": [
+      {
+        "text": "The federal portal gives these amounts for 2027.",
+        "sourceIds": [
+          "work-mig-bluecard"
+        ]
+      },
+      {
+        "text": "The lower limit applies if your degree is no more than three years old when you apply, or if the job is on the shortage list. The Federal Employment Agency must then approve.",
+        "sourceIds": [
+          "work-18g",
+          "work-mig-bluecard"
+        ]
+      },
+      {
+        "text": "The job offer must run for at least six months and match your qualification.",
+        "sourceIds": [
+          "work-18g",
+          "work-mig-bluecard"
+        ]
+      },
+      {
+        "text": "Munich's page still showed the 2026 limits when we read it: EUR 50,700 and EUR 45,934.20.",
+        "sourceIds": [
+          "work-muc-bluecard"
+        ]
+      },
+      {
+        "text": "Hamburg's page still showed the 2026 limits when we read it: EUR 50,700 and EUR 45,934.20.",
+        "sourceIds": [
+          "work-hh-bluecard"
+        ]
+      }
+    ],
+    "conditions": [
+      "Regulated jobs also need a licence to practise."
+    ],
+    "followUp": null,
+    "nextStep": "Compare your contract's gross yearly salary with the limit for the year you apply.",
+    "warning": "The limits change every January. The official notice for 2027 was not found, so these figures come from the federal portal.",
+    "office": null
+  },
+  {
+    "id": "work-qualify",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "stay"
+    ],
+    "questions": [
+      "I earn 45,000 euros, do I qualify for the Blue Card?",
+      "Will I get a work permit with my job offer?",
+      "Is my salary high enough to stay in Germany?",
+      "Does my degree count for a work permit?"
+    ],
+    "keywords": [
+      "qualify",
+      "eligible",
+      "my salary",
+      "my job offer",
+      "my degree",
+      "enough",
+      "approval"
+    ],
+    "status": "depends",
+    "short": "We can explain the rules, but only the immigration office can decide your case.",
+    "details": [
+      {
+        "text": "The Blue Card limits for 2027 are EUR 53,100, or EUR 48,108.60 for recent graduates and shortage jobs.",
+        "sourceIds": [
+          "work-mig-bluecard"
+        ]
+      },
+      {
+        "text": "There is also a permit for skilled workers with a degree. Its section names no minimum salary, but the job must be qualified work.",
+        "sourceIds": [
+          "work-18b"
+        ]
+      },
+      {
+        "text": "Skilled worker permits need a concrete job offer and, in general, approval by the Federal Employment Agency.",
+        "sourceIds": [
+          "work-18"
+        ]
+      }
+    ],
+    "conditions": [
+      "Your degree, the job, the salary and the year you apply all matter."
+    ],
+    "followUp": "Which city will you live in?",
+    "nextStep": "Take your contract and degree certificate to the immigration office, or to a qualified adviser.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "work-permit-types",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "stay"
+    ],
+    "questions": [
+      "What work permit do I need after graduation?",
+      "What is the difference between the Blue Card and a skilled worker permit?",
+      "My salary is below the Blue Card limit, is there another permit?",
+      "How do I switch from a student permit to a work permit?"
+    ],
+    "keywords": [
+      "work permit",
+      "skilled worker",
+      "Fachkraft",
+      "§ 18b",
+      "Blue Card",
+      "switch",
+      "Wechsel",
+      "Arbeitserlaubnis"
+    ],
+    "status": "found",
+    "short": "Two common permits for graduates are the EU Blue Card and the permit for skilled workers with a degree (§ 18b). The Blue Card has a salary limit.",
+    "details": [
+      {
+        "text": "The § 18b permit is for any qualified job. The section names no minimum salary.",
+        "sourceIds": [
+          "work-18b"
+        ]
+      },
+      {
+        "text": "Hamburg says the job does not have to match your degree, but it must be qualified work.",
+        "sourceIds": [
+          "work-hh-employment"
+        ]
+      },
+      {
+        "text": "Both need a concrete job offer. They are issued for four years, or for a shorter contract plus six months.",
+        "sourceIds": [
+          "work-18"
+        ]
+      },
+      {
+        "text": "Changing to a permit with a different purpose costs EUR 98 under the federal fee rules.",
+        "sourceIds": [
+          "visa-45v"
+        ]
+      },
+      {
+        "text": "Munich lists EUR 100 for a first Blue Card.",
+        "sourceIds": [
+          "work-muc-bluecard"
+        ]
+      },
+      {
+        "text": "Hamburg says you may start work only once a permit that allows it has been issued.",
+        "sourceIds": [
+          "work-hh-employment"
+        ]
+      }
+    ],
+    "conditions": [
+      "People over 45 can face an extra salary rule for a first permit."
+    ],
+    "followUp": null,
+    "nextStep": "When you have a job offer, apply for the new permit before you start the job.",
+    "warning": null,
+    "office": null
+  },
+  {
+    "id": "work-change-job",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "stay"
+    ],
+    "questions": [
+      "Can I change my job with a Blue Card?",
+      "Do I need permission to change employers?",
+      "I lost my job, do I have to tell the immigration office?",
+      "What happens to my permit if I quit?"
+    ],
+    "keywords": [
+      "change job",
+      "new employer",
+      "Arbeitgeberwechsel",
+      "lost job",
+      "quit",
+      "Kündigung",
+      "notify"
+    ],
+    "status": "depends",
+    "short": "It depends on your permit. With a Blue Card you may start a new job, but the office can review a change in the first twelve months.",
+    "details": [
+      {
+        "text": "In the first twelve months, the office can pause a job change for 30 days and refuse it if the conditions are no longer met.",
+        "sourceIds": [
+          "work-18g"
+        ]
+      },
+      {
+        "text": "Munich asks Blue Card holders to report a new job in the first 12 months, with the new contract. After that, no notice is needed.",
+        "sourceIds": [
+          "work-muc-bluecard"
+        ]
+      },
+      {
+        "text": "If the job behind your permit ends early, you must tell the immigration office within two weeks of learning this.",
+        "sourceIds": [
+          "work-82"
+        ]
+      }
+    ],
+    "conditions": [
+      "The rules for other work permits can differ. Read the note on your permit."
+    ],
+    "followUp": "Which permit do you hold now?",
+    "nextStep": "Before you resign, check the note on your permit and ask the office.",
+    "warning": "If your job has already ended, the two-week period may be running.",
+    "office": null
+  },
+  {
+    "id": "work-settlement",
+    "topic": "work",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "stages": [
+      "stay"
+    ],
+    "questions": [
+      "When can I get permanent residence after studying in Germany?",
+      "How do I get a settlement permit with a German degree?",
+      "How long until I get a Niederlassungserlaubnis?",
+      "Is permanent residence faster with a Blue Card?"
+    ],
+    "keywords": [
+      "permanent residence",
+      "settlement permit",
+      "Niederlassungserlaubnis",
+      "21 months",
+      "27 months",
+      "two years",
+      "B1",
+      "pension contributions"
+    ],
+    "status": "found",
+    "short": "With a German degree, skilled workers can apply after two years on a skilled worker permit. Blue Card holders can apply after 27 months, or 21 months with sufficient German.",
+    "details": [
+      {
+        "text": "The usual three years on a skilled worker permit drop to two with a German degree. Pension contributions drop from 36 to 24 months.",
+        "sourceIds": [
+          "work-18c"
+        ]
+      },
+      {
+        "text": "Blue Card holders need 27 months of work with basic German, or 21 months with sufficient German, plus pension contributions for that time.",
+        "sourceIds": [
+          "work-18c"
+        ]
+      },
+      {
+        "text": "The federal portal explains these levels as A1 for 27 months and B1 for 21 months.",
+        "sourceIds": [
+          "work-mig-bluecard"
+        ]
+      },
+      {
+        "text": "Munich lists German at B1, enough living space and no criminal record for skilled workers. The fee is EUR 113 and processing takes up to 12 months.",
+        "sourceIds": [
+          "work-muc-settle"
+        ]
+      }
+    ],
+    "conditions": [
+      "Time on a study permit or a job search permit is not the same as time on a skilled worker permit.",
+      "Other conditions apply, such as secured living costs."
+    ],
+    "followUp": null,
+    "nextStep": "Keep your payslips and check your pension record once a year.",
+    "warning": null,
+    "office": null
+  }
+]

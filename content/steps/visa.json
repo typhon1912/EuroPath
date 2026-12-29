@@ -1,0 +1,142 @@
+[
+  {
+    "id": "visa-step-route",
+    "topic": "visa",
+    "stage": "choose",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Check whether you need a visa",
+    "text": "Most non-EU students need a national visa before they travel. Citizens of some countries may enter first and apply in Germany. The date is our planning suggestion, not an official deadline.",
+    "timing": {
+      "anchor": "start",
+      "offsetDays": -210
+    },
+    "sourceIds": [
+      "visa-6",
+      "visa-41v"
+    ]
+  },
+  {
+    "id": "visa-step-funds",
+    "topic": "visa",
+    "stage": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Arrange proof of funds",
+    "text": "For 2027 the amount is EUR 992 a month. A blocked account (Sperrkonto), a scholarship or a declaration of commitment can be used. The date is our planning suggestion, not an official deadline.",
+    "timing": {
+      "anchor": "start",
+      "offsetDays": -150
+    },
+    "sourceIds": [
+      "visa-funds-2027",
+      "visa-mig-study"
+    ]
+  },
+  {
+    "id": "visa-step-apply",
+    "topic": "visa",
+    "stage": "visa",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Apply for your student visa",
+    "text": "Use the Consular Services Portal and your German mission's own document list. Waiting times differ by country, so apply as soon as you have your admission letter. The date is our planning suggestion, not an official deadline.",
+    "timing": {
+      "anchor": "start",
+      "offsetDays": -120
+    },
+    "sourceIds": [
+      "visa-mig-study",
+      "visa-canada"
+    ]
+  },
+  {
+    "id": "visa-step-permit-munich",
+    "topic": "visa",
+    "stage": "arrive",
+    "places": [
+      "munich"
+    ],
+    "title": "Apply for your residence permit in Munich",
+    "text": "Register your address first, then apply online before your visa expires. The city says processing can take up to 10 months. The date is our planning suggestion, not an official deadline.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 21
+    },
+    "sourceIds": [
+      "visa-muc-study"
+    ]
+  },
+  {
+    "id": "visa-step-permit-hamburg",
+    "topic": "visa",
+    "stage": "arrive",
+    "places": [
+      "hamburg"
+    ],
+    "title": "Apply for your residence permit in Hamburg",
+    "text": "Use the online service before your visa expires. Upload your documents and wait for the appointment. The date is our planning suggestion, not an official deadline.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 21
+    },
+    "sourceIds": [
+      "visa-hh-online",
+      "visa-hh-students"
+    ]
+  },
+  {
+    "id": "visa-step-90-days",
+    "topic": "visa",
+    "stage": "arrive",
+    "places": [
+      "hamburg",
+      "munich"
+    ],
+    "title": "Entered without a visa? Last day to apply",
+    "text": "If you were allowed to enter without a visa, the law gives you 90 days from entry to apply for the residence permit. Check the exact date yourself and apply earlier.",
+    "timing": {
+      "anchor": "arrival",
+      "offsetDays": 90
+    },
+    "sourceIds": [
+      "visa-41v"
+    ]
+  },
+  {
+    "id": "visa-step-extend-hamburg",
+    "topic": "visa",
+    "stage": "study",
+    "places": [
+      "hamburg"
+    ],
+    "title": "Extend your permit before it expires",
+    "text": "Check the expiry date on your card. Hamburg asks you to apply about 8 weeks before it.",
+    "timing": null,
+    "sourceIds": [
+      "visa-hh-extend",
+      "visa-81"
+    ]
+  },
+  {
+    "id": "visa-step-extend-munich",
+    "topic": "visa",
+    "stage": "study",
+    "places": [
+      "munich"
+    ],
+    "title": "Extend your permit before it expires",
+    "text": "Check the expiry date on your card. Munich says processing can take up to 10 months, so apply early.",
+    "timing": null,
+    "sourceIds": [
+      "visa-muc-study",
+      "visa-81"
+    ]
+  }
+]
