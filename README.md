@@ -95,6 +95,10 @@ These are our targets, not results.
 
 ## Background
 
+> **Why now?** More international students are choosing the EU, while numbers in the US and UK are falling. The EU hosted a record 1.65 million students from abroad in 2024, up from 1.2 million in 2016. In 2025/26, new international enrolments fell 18% in the US, and total international student numbers fell 4% in the UK. Europe is attracting talent. The next step is helping people arrive well, and stay.
+
+<sub>Sources: [Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/edn-20261117-1) for the EU, [The PIE News on Open Doors 2026](https://thepienews.com/us-total-number-of-international-students-drops-for-first-time-in-five-years/) for the US and [The PIE News on HESA figures](https://thepienews.com/taught-masters-slump-drives-27k-drop-in-uk-international-students/) for the UK. The EU figure is from 2024, the others are from 2025/26.</sub>
+
 The EU has already invested in this problem. [ACROSS](https://cordis.europa.eu/project/id/959157) was a research project on digital public services across borders. It ran from February 2021 to April 2024 with about €4 million in EU funding. In its prototype, people chose their origin, destination and purpose, and a virtual assistant guided them.
 
 EuroPath takes up that idea with a focus on international students. It is an independent project and is not affiliated with ACROSS or the European Union.
